@@ -1,0 +1,675 @@
+{
+  "source": "https://rullm.org/prices/",
+  "live_feed": "https://rullm.org/radar-status.json",
+  "updated_at": "2026-12-07",
+  "count": 17,
+  "gateways": [
+    {
+      "slug": "modelseed",
+      "name": "Modelseed",
+      "score": 89.4,
+      "uptime3d_pct": 99.6,
+      "ttft_ms": 1495,
+      "monthly_sub_rub": 0,
+      "models_count": "35+ отобранных",
+      "price_source": "api_live",
+      "features": {
+        "sbp": true,
+        "b2bUpd": false,
+        "usdtKz": true,
+        "noSub": true,
+        "nativeClaudeCode": true,
+        "nativeCodexResponses": true,
+        "promptCaching": "full",
+        "openTelemetry": true
+      },
+      "payments": [
+        "СБП QR и карты РФ (Lava)",
+        "Binance Pay (от 0,50 USDT)",
+        "USDT on-chain (NOWPayments)",
+        "0 ₽ абонплаты · баланс 365 дней"
+      ],
+      "pricing_rub_per_1m_in": {
+        "deepseek_v4_1_flash": 6.78,
+        "gpt_6_2_sol": 5.29,
+        "gpt_6_2_astra": 21.18,
+        "claude_opus_5_5": 24.37,
+        "gemini_4": 18.44
+      },
+      "pricing_rub_per_1m_out": {
+        "deepseek_v4_1_flash": 27.13,
+        "gpt_6_2_sol": 26.47,
+        "gpt_6_2_astra": 105.88,
+        "claude_opus_5_5": 121.85,
+        "gemini_4": 92.19
+      },
+      "rullm_review_url": "https://rullm.org/review/modelseed/"
+    },
+    {
+      "slug": "hydraai",
+      "name": "HydraAI",
+      "score": 85.2,
+      "uptime3d_pct": 99.1,
+      "ttft_ms": 1780,
+      "monthly_sub_rub": 0,
+      "models_count": "79 моделей (API)",
+      "price_source": "api_live",
+      "features": {
+        "sbp": true,
+        "b2bUpd": false,
+        "usdtKz": true,
+        "noSub": true,
+        "nativeClaudeCode": true,
+        "nativeCodexResponses": false,
+        "promptCaching": "partial",
+        "openTelemetry": false
+      },
+      "payments": [
+        "СБП и карты РФ (от 100 ₽)",
+        "Криптовалюта (USDT)"
+      ],
+      "pricing_rub_per_1m_in": {
+        "deepseek_v4_1_flash": 6.6,
+        "gpt_6_2_sol": 20,
+        "gpt_6_2_astra": 100,
+        "claude_opus_5_5": 188,
+        "gemini_4": 20
+      },
+      "pricing_rub_per_1m_out": {
+        "deepseek_v4_1_flash": 26.4,
+        "gpt_6_2_sol": 100,
+        "gpt_6_2_astra": 400,
+        "claude_opus_5_5": 940,
+        "gemini_4": 120
+      },
+      "rullm_review_url": "https://rullm.org/review/hydraai/"
+    },
+    {
+      "slug": "proxyapi",
+      "name": "ProxyAPI",
+      "score": 84.8,
+      "uptime3d_pct": 99.2,
+      "ttft_ms": 1950,
+      "monthly_sub_rub": 0,
+      "models_count": "100+ моделей",
+      "price_source": "web_live",
+      "features": {
+        "sbp": true,
+        "b2bUpd": true,
+        "usdtKz": false,
+        "noSub": true,
+        "nativeClaudeCode": true,
+        "nativeCodexResponses": false,
+        "promptCaching": "partial",
+        "openTelemetry": false
+      },
+      "payments": [
+        "Карты РФ и СБП (от 200 ₽)",
+        "Расчётный счёт ООО/ИП + УПД + ЭДО"
+      ],
+      "pricing_rub_per_1m_in": {
+        "deepseek_v4_1_flash": 26,
+        "gpt_6_2_sol": 420,
+        "gpt_6_2_astra": 680,
+        "claude_opus_5_5": 840,
+        "gemini_4": 450
+      },
+      "pricing_rub_per_1m_out": {
+        "deepseek_v4_1_flash": 104,
+        "gpt_6_2_sol": 1680,
+        "gpt_6_2_astra": 2720,
+        "claude_opus_5_5": 4200,
+        "gemini_4": 1800
+      },
+      "rullm_review_url": "https://rullm.org/review/proxyapi/"
+    },
+    {
+      "slug": "openrouter",
+      "name": "OpenRouter (USD эталон)",
+      "score": 83.9,
+      "uptime3d_pct": 99.5,
+      "ttft_ms": 1620,
+      "monthly_sub_rub": 0,
+      "models_count": "464 модели (API)",
+      "price_source": "api_live",
+      "features": {
+        "sbp": false,
+        "b2bUpd": false,
+        "usdtKz": true,
+        "noSub": true,
+        "nativeClaudeCode": true,
+        "nativeCodexResponses": true,
+        "promptCaching": "full",
+        "openTelemetry": false
+      },
+      "payments": [
+        "Иностранные карты (KZ / Visa / MC) + 5,5%",
+        "Криптовалюта (USDC/USDT)"
+      ],
+      "pricing_rub_per_1m_in": {
+        "deepseek_v4_1_flash": 1.65,
+        "gpt_6_2_sol": 165,
+        "gpt_6_2_astra": 660,
+        "claude_opus_5_5": 330,
+        "gemini_4": 330
+      },
+      "pricing_rub_per_1m_out": {
+        "deepseek_v4_1_flash": 16.5,
+        "gpt_6_2_sol": 825,
+        "gpt_6_2_astra": 3300,
+        "claude_opus_5_5": 1650,
+        "gemini_4": 1650
+      },
+      "rullm_review_url": "https://rullm.org/review/openrouter/"
+    },
+    {
+      "slug": "polza",
+      "name": "Polza.ai",
+      "score": 83.5,
+      "uptime3d_pct": 98.9,
+      "ttft_ms": 2200,
+      "monthly_sub_rub": 0,
+      "models_count": "400+ моделей",
+      "price_source": "manual_verified",
+      "features": {
+        "sbp": true,
+        "b2bUpd": true,
+        "usdtKz": false,
+        "noSub": true,
+        "nativeClaudeCode": true,
+        "nativeCodexResponses": false,
+        "promptCaching": "full",
+        "openTelemetry": false
+      },
+      "payments": [
+        "СБП и карты РФ",
+        "Счёт с УПД для юрлиц"
+      ],
+      "pricing_rub_per_1m_in": {
+        "deepseek_v4_1_flash": 22,
+        "gpt_6_2_sol": 340,
+        "gpt_6_2_astra": 980,
+        "claude_opus_5_5": 440,
+        "gemini_4": 280
+      },
+      "pricing_rub_per_1m_out": {
+        "deepseek_v4_1_flash": 88,
+        "gpt_6_2_sol": 1360,
+        "gpt_6_2_astra": 3920,
+        "claude_opus_5_5": 2200,
+        "gemini_4": 1120
+      },
+      "rullm_review_url": "https://rullm.org/review/polza/"
+    },
+    {
+      "slug": "vsegpt",
+      "name": "VseGPT",
+      "score": 81.2,
+      "uptime3d_pct": 98.6,
+      "ttft_ms": 2400,
+      "monthly_sub_rub": 399,
+      "models_count": "440 моделей (API)",
+      "price_source": "api_live",
+      "features": {
+        "sbp": true,
+        "b2bUpd": true,
+        "usdtKz": false,
+        "noSub": false,
+        "nativeClaudeCode": true,
+        "nativeCodexResponses": false,
+        "promptCaching": "partial",
+        "openTelemetry": false
+      },
+      "payments": [
+        "Карты РФ и СБП",
+        "Оплата по счёту для юрлиц"
+      ],
+      "pricing_rub_per_1m_in": {
+        "deepseek_v4_1_flash": 70,
+        "gpt_6_2_sol": 150,
+        "gpt_6_2_astra": 480,
+        "claude_opus_5_5": 400,
+        "gemini_4": 180
+      },
+      "pricing_rub_per_1m_out": {
+        "deepseek_v4_1_flash": 220,
+        "gpt_6_2_sol": 1300,
+        "gpt_6_2_astra": 3800,
+        "claude_opus_5_5": 2000,
+        "gemini_4": 1900
+      },
+      "rullm_review_url": "https://rullm.org/review/vsegpt/"
+    },
+    {
+      "slug": "routerai",
+      "name": "RouterAI",
+      "score": 80.4,
+      "uptime3d_pct": 98.4,
+      "ttft_ms": 2300,
+      "monthly_sub_rub": 0,
+      "models_count": "622 модели (API)",
+      "price_source": "api_live",
+      "features": {
+        "sbp": true,
+        "b2bUpd": false,
+        "usdtKz": false,
+        "noSub": true,
+        "nativeClaudeCode": true,
+        "nativeCodexResponses": false,
+        "promptCaching": "partial",
+        "openTelemetry": false
+      },
+      "payments": [
+        "СБП и карты РФ",
+        "0 ₽ абонплаты"
+      ],
+      "pricing_rub_per_1m_in": {
+        "deepseek_v4_1_flash": 16.69,
+        "gpt_6_2_sol": 216.78,
+        "gpt_6_2_astra": 867.13,
+        "claude_opus_5_5": 433.57,
+        "gemini_4": 433.57
+      },
+      "pricing_rub_per_1m_out": {
+        "deepseek_v4_1_flash": 50.08,
+        "gpt_6_2_sol": 1083.92,
+        "gpt_6_2_astra": 4335.67,
+        "claude_opus_5_5": 2167.83,
+        "gemini_4": 2167.83
+      },
+      "rullm_review_url": "https://rullm.org/review/routerai/"
+    },
+    {
+      "slug": "timeweb",
+      "name": "Timeweb Cloud AI",
+      "score": 80.1,
+      "uptime3d_pct": 99.4,
+      "ttft_ms": 1920,
+      "monthly_sub_rub": 0,
+      "models_count": "40+ моделей + РФ-хостинг",
+      "price_source": "manual_verified",
+      "features": {
+        "sbp": true,
+        "b2bUpd": true,
+        "usdtKz": false,
+        "noSub": true,
+        "nativeClaudeCode": false,
+        "nativeCodexResponses": false,
+        "promptCaching": "partial",
+        "openTelemetry": false
+      },
+      "payments": [
+        "Карты РФ и СБП",
+        "Расчётный счёт ООО/ИП + УПД/ЭДО"
+      ],
+      "pricing_rub_per_1m_in": {
+        "deepseek_v4_1_flash": 28,
+        "gpt_6_2_sol": 350,
+        "gpt_6_2_astra": 1050,
+        "claude_opus_5_5": 470,
+        "gemini_4": 290
+      },
+      "pricing_rub_per_1m_out": {
+        "deepseek_v4_1_flash": 112,
+        "gpt_6_2_sol": 1400,
+        "gpt_6_2_astra": 4200,
+        "claude_opus_5_5": 2350,
+        "gemini_4": 1160
+      },
+      "rullm_review_url": "https://rullm.org/review/timeweb/"
+    },
+    {
+      "slug": "cloudru",
+      "name": "Cloud.ru Evolution FM",
+      "score": 79.3,
+      "uptime3d_pct": 99.6,
+      "ttft_ms": 1850,
+      "monthly_sub_rub": 0,
+      "models_count": "25+ open-weight + РФ SLA",
+      "price_source": "manual_verified",
+      "features": {
+        "sbp": true,
+        "b2bUpd": true,
+        "usdtKz": false,
+        "noSub": true,
+        "nativeClaudeCode": false,
+        "nativeCodexResponses": false,
+        "promptCaching": "partial",
+        "openTelemetry": false
+      },
+      "payments": [
+        "Расчётный счёт ООО/ИП (УПД/ЭДО)",
+        "Карты РФ"
+      ],
+      "pricing_rub_per_1m_in": {
+        "deepseek_v4_1_flash": 34,
+        "gpt_6_2_sol": 450,
+        "gpt_6_2_astra": 1200,
+        "claude_opus_5_5": 550,
+        "gemini_4": 350
+      },
+      "pricing_rub_per_1m_out": {
+        "deepseek_v4_1_flash": 136,
+        "gpt_6_2_sol": 1800,
+        "gpt_6_2_astra": 4800,
+        "claude_opus_5_5": 2750,
+        "gemini_4": 1400
+      },
+      "rullm_review_url": "https://rullm.org/review/cloudru/"
+    },
+    {
+      "slug": "aitunnel",
+      "name": "AITunnel",
+      "score": 78.1,
+      "uptime3d_pct": 98.5,
+      "ttft_ms": 2350,
+      "monthly_sub_rub": 0,
+      "models_count": "80+ моделей",
+      "price_source": "manual_verified",
+      "features": {
+        "sbp": true,
+        "b2bUpd": true,
+        "usdtKz": false,
+        "noSub": true,
+        "nativeClaudeCode": true,
+        "nativeCodexResponses": false,
+        "promptCaching": "partial",
+        "openTelemetry": false
+      },
+      "payments": [
+        "Карты РФ и СБП (от 500 ₽)",
+        "Счёт для юрлиц"
+      ],
+      "pricing_rub_per_1m_in": {
+        "deepseek_v4_1_flash": 60,
+        "gpt_6_2_sol": 390,
+        "gpt_6_2_astra": 1150,
+        "claude_opus_5_5": 460,
+        "gemini_4": 310
+      },
+      "pricing_rub_per_1m_out": {
+        "deepseek_v4_1_flash": 240,
+        "gpt_6_2_sol": 1560,
+        "gpt_6_2_astra": 4600,
+        "claude_opus_5_5": 2300,
+        "gemini_4": 1240
+      },
+      "rullm_review_url": "https://rullm.org/review/aitunnel/"
+    },
+    {
+      "slug": "apihost",
+      "name": "ApiHost",
+      "score": 77.6,
+      "uptime3d_pct": 98.4,
+      "ttft_ms": 2050,
+      "monthly_sub_rub": 0,
+      "models_count": "80+ моделей",
+      "price_source": "manual_verified",
+      "features": {
+        "sbp": true,
+        "b2bUpd": false,
+        "usdtKz": true,
+        "noSub": true,
+        "nativeClaudeCode": true,
+        "nativeCodexResponses": false,
+        "promptCaching": "partial",
+        "openTelemetry": false
+      },
+      "payments": [
+        "СБП и карты РФ",
+        "Криптовалюта"
+      ],
+      "pricing_rub_per_1m_in": {
+        "deepseek_v4_1_flash": 25,
+        "gpt_6_2_sol": 290,
+        "gpt_6_2_astra": 920,
+        "claude_opus_5_5": 420,
+        "gemini_4": 250
+      },
+      "pricing_rub_per_1m_out": {
+        "deepseek_v4_1_flash": 100,
+        "gpt_6_2_sol": 1160,
+        "gpt_6_2_astra": 3680,
+        "claude_opus_5_5": 2100,
+        "gemini_4": 1000
+      },
+      "rullm_review_url": "https://rullm.org/review/apihost/"
+    },
+    {
+      "slug": "bothub",
+      "name": "BotHub",
+      "score": 76.9,
+      "uptime3d_pct": 98.1,
+      "ttft_ms": 2500,
+      "monthly_sub_rub": 0,
+      "models_count": "100+ моделей",
+      "price_source": "manual_verified",
+      "features": {
+        "sbp": true,
+        "b2bUpd": true,
+        "usdtKz": true,
+        "noSub": true,
+        "nativeClaudeCode": false,
+        "nativeCodexResponses": false,
+        "promptCaching": "none",
+        "openTelemetry": false
+      },
+      "payments": [
+        "Карты РФ и СБП (от 250 ₽)",
+        "USDT (крипто)",
+        "Счёт для юрлиц"
+      ],
+      "pricing_rub_per_1m_in": {
+        "deepseek_v4_1_flash": 32,
+        "gpt_6_2_sol": 380,
+        "gpt_6_2_astra": 1100,
+        "claude_opus_5_5": 490,
+        "gemini_4": 290
+      },
+      "pricing_rub_per_1m_out": {
+        "deepseek_v4_1_flash": 128,
+        "gpt_6_2_sol": 1520,
+        "gpt_6_2_astra": 4400,
+        "claude_opus_5_5": 2450,
+        "gemini_4": 1160
+      },
+      "rullm_review_url": "https://rullm.org/review/bothub/"
+    },
+    {
+      "slug": "neuroapi",
+      "name": "NeuroAPI",
+      "score": 76.2,
+      "uptime3d_pct": 97.8,
+      "ttft_ms": 2100,
+      "monthly_sub_rub": 0,
+      "models_count": "60+ моделей",
+      "price_source": "manual_verified",
+      "features": {
+        "sbp": true,
+        "b2bUpd": true,
+        "usdtKz": true,
+        "noSub": true,
+        "nativeClaudeCode": true,
+        "nativeCodexResponses": true,
+        "promptCaching": "partial",
+        "openTelemetry": false
+      },
+      "payments": [
+        "Карты РФ / СБП",
+        "USDT",
+        "Возможна работа с юрлицами"
+      ],
+      "pricing_rub_per_1m_in": {
+        "deepseek_v4_1_flash": 29,
+        "gpt_6_2_sol": 330,
+        "gpt_6_2_astra": 990,
+        "claude_opus_5_5": 450,
+        "gemini_4": 270
+      },
+      "pricing_rub_per_1m_out": {
+        "deepseek_v4_1_flash": 116,
+        "gpt_6_2_sol": 1320,
+        "gpt_6_2_astra": 3960,
+        "claude_opus_5_5": 2250,
+        "gemini_4": 1080
+      },
+      "rullm_review_url": "https://rullm.org/review/neuroapi/"
+    },
+    {
+      "slug": "gptunnel",
+      "name": "GPTunneL",
+      "score": 75.4,
+      "uptime3d_pct": 97.9,
+      "ttft_ms": 2600,
+      "monthly_sub_rub": 0,
+      "models_count": "100+ моделей",
+      "price_source": "manual_verified",
+      "features": {
+        "sbp": true,
+        "b2bUpd": true,
+        "usdtKz": false,
+        "noSub": true,
+        "nativeClaudeCode": false,
+        "nativeCodexResponses": false,
+        "promptCaching": "none",
+        "openTelemetry": false
+      },
+      "payments": [
+        "СБП и карты РФ (от 100 ₽)",
+        "Оплата для юрлиц"
+      ],
+      "pricing_rub_per_1m_in": {
+        "deepseek_v4_1_flash": 35,
+        "gpt_6_2_sol": 410,
+        "gpt_6_2_astra": 1180,
+        "claude_opus_5_5": 510,
+        "gemini_4": 300
+      },
+      "pricing_rub_per_1m_out": {
+        "deepseek_v4_1_flash": 140,
+        "gpt_6_2_sol": 1640,
+        "gpt_6_2_astra": 4720,
+        "claude_opus_5_5": 2550,
+        "gemini_4": 1200
+      },
+      "rullm_review_url": "https://rullm.org/review/gptunnel/"
+    },
+    {
+      "slug": "chadgpt",
+      "name": "ChadGPT / Chad API",
+      "score": 74.9,
+      "uptime3d_pct": 98.2,
+      "ttft_ms": 2550,
+      "monthly_sub_rub": 290,
+      "models_count": "40+ моделей + веб-чат",
+      "price_source": "manual_verified",
+      "features": {
+        "sbp": true,
+        "b2bUpd": true,
+        "usdtKz": false,
+        "noSub": false,
+        "nativeClaudeCode": false,
+        "nativeCodexResponses": false,
+        "promptCaching": "none",
+        "openTelemetry": false
+      },
+      "payments": [
+        "СБП и карты РФ (от 290 ₽/мес)",
+        "Оплата для юрлиц РФ"
+      ],
+      "pricing_rub_per_1m_in": {
+        "deepseek_v4_1_flash": 38,
+        "gpt_6_2_sol": 420,
+        "gpt_6_2_astra": 1220,
+        "claude_opus_5_5": 530,
+        "gemini_4": 310
+      },
+      "pricing_rub_per_1m_out": {
+        "deepseek_v4_1_flash": 152,
+        "gpt_6_2_sol": 1680,
+        "gpt_6_2_astra": 4880,
+        "claude_opus_5_5": 2650,
+        "gemini_4": 1240
+      },
+      "rullm_review_url": "https://rullm.org/review/chadgpt/"
+    },
+    {
+      "slug": "genapi",
+      "name": "GenAPI",
+      "score": 74.6,
+      "uptime3d_pct": 98,
+      "ttft_ms": 2700,
+      "monthly_sub_rub": 0,
+      "models_count": "50+ моделей",
+      "price_source": "manual_verified",
+      "features": {
+        "sbp": true,
+        "b2bUpd": true,
+        "usdtKz": false,
+        "noSub": true,
+        "nativeClaudeCode": false,
+        "nativeCodexResponses": false,
+        "promptCaching": "none",
+        "openTelemetry": false
+      },
+      "payments": [
+        "Карты РФ и СБП",
+        "Оплата по счёту для ООО/ИП"
+      ],
+      "pricing_rub_per_1m_in": {
+        "deepseek_v4_1_flash": 40,
+        "gpt_6_2_sol": 430,
+        "gpt_6_2_astra": 1250,
+        "claude_opus_5_5": 520,
+        "gemini_4": 330
+      },
+      "pricing_rub_per_1m_out": {
+        "deepseek_v4_1_flash": 160,
+        "gpt_6_2_sol": 1720,
+        "gpt_6_2_astra": 5000,
+        "claude_opus_5_5": 2600,
+        "gemini_4": 1320
+      },
+      "rullm_review_url": "https://rullm.org/review/genapi/"
+    },
+    {
+      "slug": "mitup",
+      "name": "Mitup AI",
+      "score": 74.1,
+      "uptime3d_pct": 98.1,
+      "ttft_ms": 2650,
+      "monthly_sub_rub": 0,
+      "models_count": "35+ моделей",
+      "price_source": "manual_verified",
+      "features": {
+        "sbp": true,
+        "b2bUpd": true,
+        "usdtKz": false,
+        "noSub": true,
+        "nativeClaudeCode": false,
+        "nativeCodexResponses": false,
+        "promptCaching": "none",
+        "openTelemetry": false
+      },
+      "payments": [
+        "Карты РФ и СБП",
+        "Безналичный расчёт для ООО/ИП"
+      ],
+      "pricing_rub_per_1m_in": {
+        "deepseek_v4_1_flash": 36,
+        "gpt_6_2_sol": 410,
+        "gpt_6_2_astra": 1190,
+        "claude_opus_5_5": 515,
+        "gemini_4": 315
+      },
+      "pricing_rub_per_1m_out": {
+        "deepseek_v4_1_flash": 144,
+        "gpt_6_2_sol": 1640,
+        "gpt_6_2_astra": 4760,
+        "claude_opus_5_5": 2575,
+        "gemini_4": 1260
+      },
+      "rullm_review_url": "https://rullm.org/review/mitup/"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+﻿Сервис,Провайдер,Тариф,Период,Стран в базе rullm.org,Мин. страна,Цена в валюте,Мин. цена (₽),Турция (₽),США (₽),Экономия vs США (%),Живая таблица
+ChatGPT,OpenAI,ChatGPT Plus,1 мес.,49,Филиппины (PH),₱ 999.00,1301,1634,1663,22,https://rullm.org/subscriptions/
+ChatGPT,OpenAI,ChatGPT Go,1 мес.,49,Индонезия (ID),Rp 75ribu,340,409,665,49,https://rullm.org/subscriptions/
+ChatGPT,OpenAI,ChatGPT Pro 100,1 мес.,49,Бразилия (BR),"R$ 524,90",7673,8661,8317,8,https://rullm.org/subscriptions/
+ChatGPT,OpenAI,ChatGPT Pro 200,1 мес.,49,Филиппины (PH),"₱ 9,990.00",13006,16342,16635,22,https://rullm.org/subscriptions/
+ChatGPT,OpenAI,ChatGPT Pro 500,1 мес.,49,Бразилия (BR),"R$ 2.599,90",38006,43305,41587,9,https://rullm.org/subscriptions/
+Gemini,Google,Google AI Pro (5 TB),1 мес.,50,Бразилия (BR),"R$ 96,90",1417,1634,1663,15,https://rullm.org/subscriptions/
+Gemini,Google,Google AI Plus (400 GB),1 мес.,49,Бразилия (BR),"R$ 24,99",365,409,415,12,https://rullm.org/subscriptions/
+Gemini,Google,Google AI Plus (2 TB),1 мес.,20,Чили (CL),$8.990,726,817,,0,https://rullm.org/subscriptions/
+Gemini,Google,Google AI Plus (200 GB),1 мес.,1,Канада (CA),$6.99,409,,,0,https://rullm.org/subscriptions/
+Gemini,Google,Google AI Ultra (30 TB),1 мес.,24,Филиппины (PH),"₱ 11,900.00",15493,,16634,7,https://rullm.org/subscriptions/
+Claude,Anthropic,Claude Pro,1 мес.,49,Пакистан (PK),"Rs 4,900.00",1477,1634,1663,11,https://rullm.org/subscriptions/
+Claude,Anthropic,Claude Max,1 мес.,49,Индонезия (ID),"Rp 1,999juta",9063,11439,10396,13,https://rullm.org/subscriptions/
+Claude,Anthropic,Claude Ultra,1 мес.,49,Индонезия (ID),"Rp 3,999juta",18131,21245,20793,13,https://rullm.org/subscriptions/
+Claude,Anthropic,Claude Pro Annual,1 год,49,Египет (EG),"EGP 9,999.99",15455,19610,17882,14,https://rullm.org/subscriptions/
+Grok,xAI,SuperGrok,1 мес.,49,Турция (TR),"₺1.299,99",2124,2124,2495,15,https://rullm.org/subscriptions/
+Grok,xAI,SuperGrok Lite,1 мес.,48,Индонезия (ID),Rp 169ribu,766,817,832,8,https://rullm.org/subscriptions/
+Grok,xAI,SuperGrok Plus,1 мес.,49,Пакистан (PK),"Rs 24,900.00",7507,8171,8317,10,https://rullm.org/subscriptions/
+Grok,xAI,SuperGrok Heavy,1 мес.,49,Филиппины (PH),"₱ 14,990.00",19516,21245,24952,22,https://rullm.org/subscriptions/

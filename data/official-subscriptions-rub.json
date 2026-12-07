@@ -1,0 +1,2556 @@
+{
+  "source": "https://rullm.org/subscriptions/",
+  "updated_at": "2026-12-07",
+  "fx_usd_rub": 83.1739,
+  "fx_rub_kzt_approx": 6,
+  "apps": [
+    {
+      "slug": "chatgpt",
+      "name": "ChatGPT",
+      "vendor": "OpenAI",
+      "plans": [
+        {
+          "slug": "plus_monthly",
+          "label": "ChatGPT Plus",
+          "duration": "1 мес.",
+          "totalRegionsOnRullm": 49,
+          "minCountryCode": "PH",
+          "minCountry": "Филиппины",
+          "minLocalPrice": "₱ 999.00",
+          "minRub": 1301,
+          "minKztApprox": 7804,
+          "trRub": 1634,
+          "usRub": 1663,
+          "savingsVsUsPct": 22,
+          "regions": [
+            {
+              "countryCode": "PH",
+              "country": "Филиппины",
+              "currency": "PHP",
+              "localPrice": "₱ 999.00",
+              "rubPrice": 1300.64,
+              "kztApprox": 7804
+            },
+            {
+              "countryCode": "BR",
+              "country": "Бразилия",
+              "currency": "BRL",
+              "localPrice": "R$ 99,90",
+              "rubPrice": 1460.38,
+              "kztApprox": 8762
+            },
+            {
+              "countryCode": "CA",
+              "country": "Канада",
+              "currency": "CAD",
+              "localPrice": "$24.99",
+              "rubPrice": 1462.6,
+              "kztApprox": 8776
+            },
+            {
+              "countryCode": "PK",
+              "country": "Пакистан",
+              "currency": "PKR",
+              "localPrice": "Rs 4,900.00",
+              "rubPrice": 1477.35,
+              "kztApprox": 8864
+            },
+            {
+              "countryCode": "EG",
+              "country": "Египет",
+              "currency": "EGP",
+              "localPrice": "EGP 999.99",
+              "rubPrice": 1545.45,
+              "kztApprox": 9273
+            },
+            {
+              "countryCode": "JP",
+              "country": "Япония",
+              "currency": "JPY",
+              "localPrice": "¥3,000",
+              "rubPrice": 1554.21,
+              "kztApprox": 9325
+            },
+            {
+              "countryCode": "ID",
+              "country": "Индонезия",
+              "currency": "IDR",
+              "localPrice": "Rp 349ribu",
+              "rubPrice": 1582.37,
+              "kztApprox": 9494
+            },
+            {
+              "countryCode": "VN",
+              "country": "Вьетнам",
+              "currency": "VND",
+              "localPrice": "499.000đ",
+              "rubPrice": 1593.31,
+              "kztApprox": 9560
+            },
+            {
+              "countryCode": "CL",
+              "country": "Чили",
+              "currency": "CLP",
+              "localPrice": "$19.990",
+              "rubPrice": 1613.73,
+              "kztApprox": 9682
+            },
+            {
+              "countryCode": "TR",
+              "country": "Турция",
+              "currency": "TRY",
+              "localPrice": "₺999,99",
+              "rubPrice": 1634.19,
+              "kztApprox": 9805
+            },
+            {
+              "countryCode": "AU",
+              "country": "Австралия",
+              "currency": "AUD",
+              "localPrice": "$29.99",
+              "rubPrice": 1645,
+              "kztApprox": 9870
+            },
+            {
+              "countryCode": "US",
+              "country": "США",
+              "currency": "USD",
+              "localPrice": "$19.99",
+              "rubPrice": 1662.65,
+              "kztApprox": 9976
+            },
+            {
+              "countryCode": "IN",
+              "country": "Индия",
+              "currency": "INR",
+              "localPrice": "₹ 1,999",
+              "rubPrice": 1791.57,
+              "kztApprox": 10749
+            },
+            {
+              "countryCode": "DE",
+              "country": "Германия",
+              "currency": "EUR",
+              "localPrice": "22,99 €",
+              "rubPrice": 2071.54,
+              "kztApprox": 12429
+            },
+            {
+              "countryCode": "GB",
+              "country": "Великобритания",
+              "currency": "GBP",
+              "localPrice": "£19.99",
+              "rubPrice": 2161.55,
+              "kztApprox": 12969
+            }
+          ]
+        },
+        {
+          "slug": "go_monthly",
+          "label": "ChatGPT Go",
+          "duration": "1 мес.",
+          "totalRegionsOnRullm": 49,
+          "minCountryCode": "ID",
+          "minCountry": "Индонезия",
+          "minLocalPrice": "Rp 75ribu",
+          "minRub": 340,
+          "minKztApprox": 2040,
+          "trRub": 409,
+          "usRub": 665,
+          "savingsVsUsPct": 49,
+          "regions": [
+            {
+              "countryCode": "ID",
+              "country": "Индонезия",
+              "currency": "IDR",
+              "localPrice": "Rp 75ribu",
+              "rubPrice": 340.05,
+              "kztApprox": 2040
+            },
+            {
+              "countryCode": "IN",
+              "country": "Индия",
+              "currency": "INR",
+              "localPrice": "₹ 399",
+              "rubPrice": 357.6,
+              "kztApprox": 2146
+            },
+            {
+              "countryCode": "EG",
+              "country": "Египет",
+              "currency": "EGP",
+              "localPrice": "EGP 249.99",
+              "rubPrice": 386.35,
+              "kztApprox": 2318
+            },
+            {
+              "countryCode": "PH",
+              "country": "Филиппины",
+              "currency": "PHP",
+              "localPrice": "₱ 300.00",
+              "rubPrice": 390.58,
+              "kztApprox": 2343
+            },
+            {
+              "countryCode": "TR",
+              "country": "Турция",
+              "currency": "TRY",
+              "localPrice": "₺249,99",
+              "rubPrice": 408.53,
+              "kztApprox": 2451
+            },
+            {
+              "countryCode": "NG",
+              "country": "Нигерия",
+              "currency": "NGN",
+              "localPrice": "₦ 6,900.00",
+              "rubPrice": 421.36,
+              "kztApprox": 2528
+            },
+            {
+              "countryCode": "VN",
+              "country": "Вьетнам",
+              "currency": "VND",
+              "localPrice": "132.000đ",
+              "rubPrice": 421.48,
+              "kztApprox": 2529
+            },
+            {
+              "countryCode": "PK",
+              "country": "Пакистан",
+              "currency": "PKR",
+              "localPrice": "Rs 1,400.00",
+              "rubPrice": 422.1,
+              "kztApprox": 2533
+            },
+            {
+              "countryCode": "PE",
+              "country": "Перу",
+              "currency": "PEN",
+              "localPrice": "S/ 19.90",
+              "rubPrice": 475.17,
+              "kztApprox": 2851
+            },
+            {
+              "countryCode": "MY",
+              "country": "Малайзия",
+              "currency": "MYR",
+              "localPrice": "RM23.99",
+              "rubPrice": 477.38,
+              "kztApprox": 2864
+            },
+            {
+              "countryCode": "AR",
+              "country": "Аргентина",
+              "currency": "USD",
+              "localPrice": "USD 5.99",
+              "rubPrice": 498.21,
+              "kztApprox": 2989
+            },
+            {
+              "countryCode": "RO",
+              "country": "Румыния",
+              "currency": "RON",
+              "localPrice": "29,99 lei",
+              "rubPrice": 504.26,
+              "kztApprox": 3026
+            },
+            {
+              "countryCode": "BR",
+              "country": "Бразилия",
+              "currency": "BRL",
+              "localPrice": "R$ 39,90",
+              "rubPrice": 583.27,
+              "kztApprox": 3500
+            },
+            {
+              "countryCode": "US",
+              "country": "США",
+              "currency": "USD",
+              "localPrice": "$8.00",
+              "rubPrice": 665.39,
+              "kztApprox": 3992
+            },
+            {
+              "countryCode": "DE",
+              "country": "Германия",
+              "currency": "EUR",
+              "localPrice": "7,99 €",
+              "rubPrice": 719.95,
+              "kztApprox": 4320
+            },
+            {
+              "countryCode": "JP",
+              "country": "Япония",
+              "currency": "JPY",
+              "localPrice": "¥1,400",
+              "rubPrice": 725.3,
+              "kztApprox": 4352
+            },
+            {
+              "countryCode": "GB",
+              "country": "Великобритания",
+              "currency": "GBP",
+              "localPrice": "£6.99",
+              "rubPrice": 755.84,
+              "kztApprox": 4535
+            }
+          ]
+        },
+        {
+          "slug": "pro_100",
+          "label": "ChatGPT Pro 100",
+          "duration": "1 мес.",
+          "totalRegionsOnRullm": 49,
+          "minCountryCode": "BR",
+          "minCountry": "Бразилия",
+          "minLocalPrice": "R$ 524,90",
+          "minRub": 7673,
+          "minKztApprox": 46039,
+          "trRub": 8661,
+          "usRub": 8317,
+          "savingsVsUsPct": 8,
+          "regions": [
+            {
+              "countryCode": "BR",
+              "country": "Бразилия",
+              "currency": "BRL",
+              "localPrice": "R$ 524,90",
+              "rubPrice": 7673.19,
+              "kztApprox": 46039
+            },
+            {
+              "countryCode": "IL",
+              "country": "Израиль",
+              "currency": "ILS",
+              "localPrice": "₪309.90",
+              "rubPrice": 7865.88,
+              "kztApprox": 47195
+            },
+            {
+              "countryCode": "CH",
+              "country": "Швейцария",
+              "currency": "CHF",
+              "localPrice": "CHF 83.00",
+              "rubPrice": 8099.93,
+              "kztApprox": 48600
+            },
+            {
+              "countryCode": "TH",
+              "country": "Таиланд",
+              "currency": "THB",
+              "localPrice": "฿3,350.00",
+              "rubPrice": 8212.8,
+              "kztApprox": 49277
+            },
+            {
+              "countryCode": "CL",
+              "country": "Чили",
+              "currency": "CLP",
+              "localPrice": "$102.990",
+              "rubPrice": 8314.07,
+              "kztApprox": 49884
+            },
+            {
+              "countryCode": "US",
+              "country": "США",
+              "currency": "USD",
+              "localPrice": "$100.00",
+              "rubPrice": 8317.39,
+              "kztApprox": 49904
+            },
+            {
+              "countryCode": "AR",
+              "country": "Аргентина",
+              "currency": "USD",
+              "localPrice": "USD 100.00",
+              "rubPrice": 8317.39,
+              "kztApprox": 49904
+            },
+            {
+              "countryCode": "TW",
+              "country": "Тайвань",
+              "currency": "TWD",
+              "localPrice": "$3,300.00",
+              "rubPrice": 8322.36,
+              "kztApprox": 49934
+            },
+            {
+              "countryCode": "EG",
+              "country": "Египет",
+              "currency": "EGP",
+              "localPrice": "EGP 5,399.99",
+              "rubPrice": 8345.49,
+              "kztApprox": 50073
+            },
+            {
+              "countryCode": "MY",
+              "country": "Малайзия",
+              "currency": "MYR",
+              "localPrice": "RM419.90",
+              "rubPrice": 8355.72,
+              "kztApprox": 50134
+            },
+            {
+              "countryCode": "MX",
+              "country": "Мексика",
+              "currency": "MXN",
+              "localPrice": "$1,989.00",
+              "rubPrice": 8380.74,
+              "kztApprox": 50284
+            },
+            {
+              "countryCode": "PK",
+              "country": "Пакистан",
+              "currency": "PKR",
+              "localPrice": "Rs 27,999.00",
+              "rubPrice": 8441.7,
+              "kztApprox": 50650
+            },
+            {
+              "countryCode": "PH",
+              "country": "Филиппины",
+              "currency": "PHP",
+              "localPrice": "₱ 6,490.00",
+              "rubPrice": 8449.58,
+              "kztApprox": 50697
+            },
+            {
+              "countryCode": "ID",
+              "country": "Индонезия",
+              "currency": "IDR",
+              "localPrice": "Rp 1,889juta",
+              "rubPrice": 8564.73,
+              "kztApprox": 51388
+            },
+            {
+              "countryCode": "TR",
+              "country": "Турция",
+              "currency": "TRY",
+              "localPrice": "₺5.299,99",
+              "rubPrice": 8661.26,
+              "kztApprox": 51968
+            },
+            {
+              "countryCode": "JP",
+              "country": "Япония",
+              "currency": "JPY",
+              "localPrice": "¥16,800",
+              "rubPrice": 8703.56,
+              "kztApprox": 52221
+            },
+            {
+              "countryCode": "DE",
+              "country": "Германия",
+              "currency": "EUR",
+              "localPrice": "102,99 €",
+              "rubPrice": 9280.05,
+              "kztApprox": 55680
+            },
+            {
+              "countryCode": "IN",
+              "country": "Индия",
+              "currency": "INR",
+              "localPrice": "₹ 10,699",
+              "rubPrice": 9588.79,
+              "kztApprox": 57533
+            },
+            {
+              "countryCode": "GB",
+              "country": "Великобритания",
+              "currency": "GBP",
+              "localPrice": "£88.90",
+              "rubPrice": 9612.89,
+              "kztApprox": 57677
+            }
+          ]
+        },
+        {
+          "slug": "pro_200",
+          "label": "ChatGPT Pro 200",
+          "duration": "1 мес.",
+          "totalRegionsOnRullm": 49,
+          "minCountryCode": "PH",
+          "minCountry": "Филиппины",
+          "minLocalPrice": "₱ 9,990.00",
+          "minRub": 13006,
+          "minKztApprox": 78038,
+          "trRub": 16342,
+          "usRub": 16635,
+          "savingsVsUsPct": 22,
+          "regions": [
+            {
+              "countryCode": "PH",
+              "country": "Филиппины",
+              "currency": "PHP",
+              "localPrice": "₱ 9,990.00",
+              "rubPrice": 13006.37,
+              "kztApprox": 78038
+            },
+            {
+              "countryCode": "CA",
+              "country": "Канада",
+              "currency": "CAD",
+              "localPrice": "$249.00",
+              "rubPrice": 14573.33,
+              "kztApprox": 87440
+            },
+            {
+              "countryCode": "BR",
+              "country": "Бразилия",
+              "currency": "BRL",
+              "localPrice": "R$ 999,90",
+              "rubPrice": 14616.93,
+              "kztApprox": 87702
+            },
+            {
+              "countryCode": "PK",
+              "country": "Пакистан",
+              "currency": "PKR",
+              "localPrice": "Rs 49,900.00",
+              "rubPrice": 15044.85,
+              "kztApprox": 90269
+            },
+            {
+              "countryCode": "EG",
+              "country": "Египет",
+              "currency": "EGP",
+              "localPrice": "EGP 9,999.99",
+              "rubPrice": 15454.62,
+              "kztApprox": 92728
+            },
+            {
+              "countryCode": "JP",
+              "country": "Япония",
+              "currency": "JPY",
+              "localPrice": "¥30,000",
+              "rubPrice": 15542.07,
+              "kztApprox": 93252
+            },
+            {
+              "countryCode": "ID",
+              "country": "Индонезия",
+              "currency": "IDR",
+              "localPrice": "Rp 3,499juta",
+              "rubPrice": 15864.47,
+              "kztApprox": 95187
+            },
+            {
+              "countryCode": "VN",
+              "country": "Вьетнам",
+              "currency": "VND",
+              "localPrice": "4.999.000đ",
+              "rubPrice": 15961.81,
+              "kztApprox": 95771
+            },
+            {
+              "countryCode": "CL",
+              "country": "Чили",
+              "currency": "CLP",
+              "localPrice": "$199.990",
+              "rubPrice": 16144.59,
+              "kztApprox": 96868
+            },
+            {
+              "countryCode": "TR",
+              "country": "Турция",
+              "currency": "TRY",
+              "localPrice": "₺9.999,99",
+              "rubPrice": 16342.01,
+              "kztApprox": 98052
+            },
+            {
+              "countryCode": "AU",
+              "country": "Австралия",
+              "currency": "AUD",
+              "localPrice": "$300.00",
+              "rubPrice": 16455.49,
+              "kztApprox": 98733
+            },
+            {
+              "countryCode": "US",
+              "country": "США",
+              "currency": "USD",
+              "localPrice": "$200.00",
+              "rubPrice": 16634.78,
+              "kztApprox": 99809
+            },
+            {
+              "countryCode": "IN",
+              "country": "Индия",
+              "currency": "INR",
+              "localPrice": "₹ 19,900",
+              "rubPrice": 17835.02,
+              "kztApprox": 107010
+            },
+            {
+              "countryCode": "DE",
+              "country": "Германия",
+              "currency": "EUR",
+              "localPrice": "229,00 €",
+              "rubPrice": 20634.35,
+              "kztApprox": 123806
+            },
+            {
+              "countryCode": "GB",
+              "country": "Великобритания",
+              "currency": "GBP",
+              "localPrice": "£200.00",
+              "rubPrice": 21626.3,
+              "kztApprox": 129758
+            }
+          ]
+        },
+        {
+          "slug": "pro_500",
+          "label": "ChatGPT Pro 500",
+          "duration": "1 мес.",
+          "totalRegionsOnRullm": 49,
+          "minCountryCode": "BR",
+          "minCountry": "Бразилия",
+          "minLocalPrice": "R$ 2.599,90",
+          "minRub": 38006,
+          "minKztApprox": 228038,
+          "trRub": 43305,
+          "usRub": 41587,
+          "savingsVsUsPct": 9,
+          "regions": [
+            {
+              "countryCode": "BR",
+              "country": "Бразилия",
+              "currency": "BRL",
+              "localPrice": "R$ 2.599,90",
+              "rubPrice": 38006.34,
+              "kztApprox": 228038
+            },
+            {
+              "countryCode": "IL",
+              "country": "Израиль",
+              "currency": "ILS",
+              "localPrice": "₪1,549.90",
+              "rubPrice": 39339.56,
+              "kztApprox": 236037
+            },
+            {
+              "countryCode": "TH",
+              "country": "Таиланд",
+              "currency": "THB",
+              "localPrice": "฿16,490.00",
+              "rubPrice": 40426.57,
+              "kztApprox": 242559
+            },
+            {
+              "countryCode": "CH",
+              "country": "Швейцария",
+              "currency": "CHF",
+              "localPrice": "CHF 415.00",
+              "rubPrice": 40499.66,
+              "kztApprox": 242998
+            },
+            {
+              "countryCode": "CL",
+              "country": "Чили",
+              "currency": "CLP",
+              "localPrice": "$509.990",
+              "rubPrice": 41169.96,
+              "kztApprox": 247020
+            },
+            {
+              "countryCode": "US",
+              "country": "США",
+              "currency": "USD",
+              "localPrice": "$500.00",
+              "rubPrice": 41586.96,
+              "kztApprox": 249522
+            },
+            {
+              "countryCode": "AR",
+              "country": "Аргентина",
+              "currency": "USD",
+              "localPrice": "USD 500.00",
+              "rubPrice": 41586.96,
+              "kztApprox": 249522
+            },
+            {
+              "countryCode": "TW",
+              "country": "Тайвань",
+              "currency": "TWD",
+              "localPrice": "$16,500.00",
+              "rubPrice": 41611.81,
+              "kztApprox": 249671
+            },
+            {
+              "countryCode": "MX",
+              "country": "Мексика",
+              "currency": "MXN",
+              "localPrice": "$9,899.00",
+              "rubPrice": 41709.85,
+              "kztApprox": 250259
+            },
+            {
+              "countryCode": "EG",
+              "country": "Египет",
+              "currency": "EGP",
+              "localPrice": "EGP 26,999.99",
+              "rubPrice": 41727.51,
+              "kztApprox": 250365
+            },
+            {
+              "countryCode": "MY",
+              "country": "Малайзия",
+              "currency": "MYR",
+              "localPrice": "RM2,099.90",
+              "rubPrice": 41786.56,
+              "kztApprox": 250719
+            },
+            {
+              "countryCode": "PK",
+              "country": "Пакистан",
+              "currency": "PKR",
+              "localPrice": "Rs 139,999.00",
+              "rubPrice": 42209.7,
+              "kztApprox": 253258
+            },
+            {
+              "countryCode": "PH",
+              "country": "Филиппины",
+              "currency": "PHP",
+              "localPrice": "₱ 32,490.00",
+              "rubPrice": 42300,
+              "kztApprox": 253800
+            },
+            {
+              "countryCode": "ID",
+              "country": "Индонезия",
+              "currency": "IDR",
+              "localPrice": "Rp 9,399juta",
+              "rubPrice": 42615.07,
+              "kztApprox": 255690
+            },
+            {
+              "countryCode": "TR",
+              "country": "Турция",
+              "currency": "TRY",
+              "localPrice": "₺26.499,00",
+              "rubPrice": 43304.75,
+              "kztApprox": 259829
+            },
+            {
+              "countryCode": "JP",
+              "country": "Япония",
+              "currency": "JPY",
+              "localPrice": "¥84,000",
+              "rubPrice": 43517.8,
+              "kztApprox": 261107
+            },
+            {
+              "countryCode": "DE",
+              "country": "Германия",
+              "currency": "EUR",
+              "localPrice": "509,99 €",
+              "rubPrice": 45953.32,
+              "kztApprox": 275720
+            },
+            {
+              "countryCode": "IN",
+              "country": "Индия",
+              "currency": "INR",
+              "localPrice": "₹ 52,900",
+              "rubPrice": 47410.67,
+              "kztApprox": 284464
+            },
+            {
+              "countryCode": "GB",
+              "country": "Великобритания",
+              "currency": "GBP",
+              "localPrice": "£444.99",
+              "rubPrice": 48117.43,
+              "kztApprox": 288705
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gemini",
+      "name": "Gemini",
+      "vendor": "Google",
+      "plans": [
+        {
+          "slug": "ai_pro",
+          "label": "Google AI Pro (5 TB)",
+          "duration": "1 мес.",
+          "totalRegionsOnRullm": 50,
+          "minCountryCode": "BR",
+          "minCountry": "Бразилия",
+          "minLocalPrice": "R$ 96,90",
+          "minRub": 1417,
+          "minKztApprox": 8499,
+          "trRub": 1634,
+          "usRub": 1663,
+          "savingsVsUsPct": 15,
+          "regions": [
+            {
+              "countryCode": "BR",
+              "country": "Бразилия",
+              "currency": "BRL",
+              "localPrice": "R$ 96,90",
+              "rubPrice": 1416.52,
+              "kztApprox": 8499
+            },
+            {
+              "countryCode": "JP",
+              "country": "Япония",
+              "currency": "JPY",
+              "localPrice": "¥2,900",
+              "rubPrice": 1502.4,
+              "kztApprox": 9014
+            },
+            {
+              "countryCode": "VN",
+              "country": "Вьетнам",
+              "currency": "VND",
+              "localPrice": "489.000đ",
+              "rubPrice": 1561.38,
+              "kztApprox": 9368
+            },
+            {
+              "countryCode": "CA",
+              "country": "Канада",
+              "currency": "CAD",
+              "localPrice": "$26.99",
+              "rubPrice": 1579.66,
+              "kztApprox": 9478
+            },
+            {
+              "countryCode": "ID",
+              "country": "Индонезия",
+              "currency": "IDR",
+              "localPrice": "Rp 359ribu",
+              "rubPrice": 1627.71,
+              "kztApprox": 9766
+            },
+            {
+              "countryCode": "TR",
+              "country": "Турция",
+              "currency": "TRY",
+              "localPrice": "₺999,99",
+              "rubPrice": 1634.19,
+              "kztApprox": 9805
+            },
+            {
+              "countryCode": "TW",
+              "country": "Тайвань",
+              "currency": "TWD",
+              "localPrice": "$650.00",
+              "rubPrice": 1639.25,
+              "kztApprox": 9836
+            },
+            {
+              "countryCode": "NZ",
+              "country": "Новая Зеландия",
+              "currency": "NZD",
+              "localPrice": "$36.99",
+              "rubPrice": 1657.41,
+              "kztApprox": 9944
+            },
+            {
+              "countryCode": "CH",
+              "country": "Швейцария",
+              "currency": "CHF",
+              "localPrice": "CHF 17.00",
+              "rubPrice": 1659.02,
+              "kztApprox": 9954
+            },
+            {
+              "countryCode": "US",
+              "country": "США",
+              "currency": "USD",
+              "localPrice": "$19.99",
+              "rubPrice": 1662.65,
+              "kztApprox": 9976
+            },
+            {
+              "countryCode": "AR",
+              "country": "Аргентина",
+              "currency": "USD",
+              "localPrice": "USD 19.99",
+              "rubPrice": 1662.65,
+              "kztApprox": 9976
+            },
+            {
+              "countryCode": "UA",
+              "country": "Украина",
+              "currency": "USD",
+              "localPrice": "19,99 USD",
+              "rubPrice": 1662.65,
+              "kztApprox": 9976
+            },
+            {
+              "countryCode": "PK",
+              "country": "Пакистан",
+              "currency": "PKR",
+              "localPrice": "Rs 5,600.00",
+              "rubPrice": 1688.4,
+              "kztApprox": 10130
+            },
+            {
+              "countryCode": "PH",
+              "country": "Филиппины",
+              "currency": "PHP",
+              "localPrice": "₱ 1,300.00",
+              "rubPrice": 1692.52,
+              "kztApprox": 10155
+            },
+            {
+              "countryCode": "EG",
+              "country": "Египет",
+              "currency": "EGP",
+              "localPrice": "EGP 1,099.99",
+              "rubPrice": 1699.99,
+              "kztApprox": 10200
+            },
+            {
+              "countryCode": "IN",
+              "country": "Индия",
+              "currency": "INR",
+              "localPrice": "₹ 1,950",
+              "rubPrice": 1747.65,
+              "kztApprox": 10486
+            },
+            {
+              "countryCode": "DE",
+              "country": "Германия",
+              "currency": "EUR",
+              "localPrice": "21,99 €",
+              "rubPrice": 1981.44,
+              "kztApprox": 11889
+            },
+            {
+              "countryCode": "GB",
+              "country": "Великобритания",
+              "currency": "GBP",
+              "localPrice": "£18.99",
+              "rubPrice": 2053.42,
+              "kztApprox": 12321
+            }
+          ]
+        },
+        {
+          "slug": "ai_plus",
+          "label": "Google AI Plus (400 GB)",
+          "duration": "1 мес.",
+          "totalRegionsOnRullm": 49,
+          "minCountryCode": "BR",
+          "minCountry": "Бразилия",
+          "minLocalPrice": "R$ 24,99",
+          "minRub": 365,
+          "minKztApprox": 2192,
+          "trRub": 409,
+          "usRub": 415,
+          "savingsVsUsPct": 12,
+          "regions": [
+            {
+              "countryCode": "BR",
+              "country": "Бразилия",
+              "currency": "BRL",
+              "localPrice": "R$ 24,99",
+              "rubPrice": 365.31,
+              "kztApprox": 2192
+            },
+            {
+              "countryCode": "JP",
+              "country": "Япония",
+              "currency": "JPY",
+              "localPrice": "¥720",
+              "rubPrice": 373.01,
+              "kztApprox": 2238
+            },
+            {
+              "countryCode": "CL",
+              "country": "Чили",
+              "currency": "CLP",
+              "localPrice": "$4.690",
+              "rubPrice": 378.61,
+              "kztApprox": 2272
+            },
+            {
+              "countryCode": "NZ",
+              "country": "Новая Зеландия",
+              "currency": "NZD",
+              "localPrice": "$8.99",
+              "rubPrice": 402.81,
+              "kztApprox": 2417
+            },
+            {
+              "countryCode": "HK",
+              "country": "Гонконг",
+              "currency": "HKD",
+              "localPrice": "HK$ 38.00",
+              "rubPrice": 404.28,
+              "kztApprox": 2426
+            },
+            {
+              "countryCode": "TR",
+              "country": "Турция",
+              "currency": "TRY",
+              "localPrice": "₺249,99",
+              "rubPrice": 408.53,
+              "kztApprox": 2451
+            },
+            {
+              "countryCode": "ID",
+              "country": "Индонезия",
+              "currency": "IDR",
+              "localPrice": "Rp 91ribu",
+              "rubPrice": 412.59,
+              "kztApprox": 2476
+            },
+            {
+              "countryCode": "US",
+              "country": "США",
+              "currency": "USD",
+              "localPrice": "$4.99",
+              "rubPrice": 415.04,
+              "kztApprox": 2490
+            },
+            {
+              "countryCode": "AR",
+              "country": "Аргентина",
+              "currency": "USD",
+              "localPrice": "USD 4.99",
+              "rubPrice": 415.04,
+              "kztApprox": 2490
+            },
+            {
+              "countryCode": "UA",
+              "country": "Украина",
+              "currency": "USD",
+              "localPrice": "4,99 USD",
+              "rubPrice": 415.04,
+              "kztApprox": 2490
+            },
+            {
+              "countryCode": "TW",
+              "country": "Тайвань",
+              "currency": "TWD",
+              "localPrice": "$165.00",
+              "rubPrice": 416.12,
+              "kztApprox": 2497
+            },
+            {
+              "countryCode": "PH",
+              "country": "Филиппины",
+              "currency": "PHP",
+              "localPrice": "₱ 320.00",
+              "rubPrice": 416.62,
+              "kztApprox": 2500
+            },
+            {
+              "countryCode": "PK",
+              "country": "Пакистан",
+              "currency": "PKR",
+              "localPrice": "Rs 1,400.00",
+              "rubPrice": 422.1,
+              "kztApprox": 2533
+            },
+            {
+              "countryCode": "IN",
+              "country": "Индия",
+              "currency": "INR",
+              "localPrice": "₹ 479",
+              "rubPrice": 429.3,
+              "kztApprox": 2576
+            },
+            {
+              "countryCode": "EG",
+              "country": "Египет",
+              "currency": "EGP",
+              "localPrice": "EGP 279.99",
+              "rubPrice": 432.71,
+              "kztApprox": 2596
+            },
+            {
+              "countryCode": "DE",
+              "country": "Германия",
+              "currency": "EUR",
+              "localPrice": "4,99 €",
+              "rubPrice": 449.63,
+              "kztApprox": 2698
+            },
+            {
+              "countryCode": "GB",
+              "country": "Великобритания",
+              "currency": "GBP",
+              "localPrice": "£4.49",
+              "rubPrice": 485.51,
+              "kztApprox": 2913
+            }
+          ]
+        },
+        {
+          "slug": "ai_plus_2tb",
+          "label": "Google AI Plus (2 TB)",
+          "duration": "1 мес.",
+          "totalRegionsOnRullm": 20,
+          "minCountryCode": "CL",
+          "minCountry": "Чили",
+          "minLocalPrice": "$8.990",
+          "minRub": 726,
+          "minKztApprox": 4354,
+          "trRub": 817,
+          "usRub": null,
+          "savingsVsUsPct": 0,
+          "regions": [
+            {
+              "countryCode": "CL",
+              "country": "Чили",
+              "currency": "CLP",
+              "localPrice": "$8.990",
+              "rubPrice": 725.74,
+              "kztApprox": 4354
+            },
+            {
+              "countryCode": "BR",
+              "country": "Бразилия",
+              "currency": "BRL",
+              "localPrice": "R$ 49,99",
+              "rubPrice": 730.77,
+              "kztApprox": 4385
+            },
+            {
+              "countryCode": "SA",
+              "country": "Саудовская Аравия",
+              "currency": "SAR",
+              "localPrice": "SAR 34.99",
+              "rubPrice": 776.09,
+              "kztApprox": 4657
+            },
+            {
+              "countryCode": "SE",
+              "country": "Швеция",
+              "currency": "SEK",
+              "localPrice": "99,00 kr",
+              "rubPrice": 794.7,
+              "kztApprox": 4768
+            },
+            {
+              "countryCode": "TR",
+              "country": "Турция",
+              "currency": "TRY",
+              "localPrice": "₺499,99",
+              "rubPrice": 817.09,
+              "kztApprox": 4903
+            },
+            {
+              "countryCode": "CA",
+              "country": "Канада",
+              "currency": "CAD",
+              "localPrice": "$13.99",
+              "rubPrice": 818.8,
+              "kztApprox": 4913
+            },
+            {
+              "countryCode": "AR",
+              "country": "Аргентина",
+              "currency": "USD",
+              "localPrice": "USD 9.99",
+              "rubPrice": 830.91,
+              "kztApprox": 4985
+            },
+            {
+              "countryCode": "PK",
+              "country": "Пакистан",
+              "currency": "PKR",
+              "localPrice": "Rs 2,800.00",
+              "rubPrice": 844.2,
+              "kztApprox": 5065
+            },
+            {
+              "countryCode": "MY",
+              "country": "Малайзия",
+              "currency": "MYR",
+              "localPrice": "RM42.90",
+              "rubPrice": 853.68,
+              "kztApprox": 5122
+            },
+            {
+              "countryCode": "PE",
+              "country": "Перу",
+              "currency": "PEN",
+              "localPrice": "S/ 35.99",
+              "rubPrice": 859.36,
+              "kztApprox": 5156
+            },
+            {
+              "countryCode": "EG",
+              "country": "Египет",
+              "currency": "EGP",
+              "localPrice": "EGP 559.99",
+              "rubPrice": 865.44,
+              "kztApprox": 5193
+            },
+            {
+              "countryCode": "HU",
+              "country": "Венгрия",
+              "currency": "HUF",
+              "localPrice": "HUF3,590.00",
+              "rubPrice": 875.96,
+              "kztApprox": 5256
+            },
+            {
+              "countryCode": "DE",
+              "country": "Германия",
+              "currency": "EUR",
+              "localPrice": "9,99 €",
+              "rubPrice": 900.16,
+              "kztApprox": 5401
+            }
+          ]
+        },
+        {
+          "slug": "ai_plus_200gb",
+          "label": "Google AI Plus (200 GB)",
+          "duration": "1 мес.",
+          "totalRegionsOnRullm": 1,
+          "minCountryCode": "CA",
+          "minCountry": "Канада",
+          "minLocalPrice": "$6.99",
+          "minRub": 409,
+          "minKztApprox": 2455,
+          "trRub": null,
+          "usRub": null,
+          "savingsVsUsPct": 0,
+          "regions": [
+            {
+              "countryCode": "CA",
+              "country": "Канада",
+              "currency": "CAD",
+              "localPrice": "$6.99",
+              "rubPrice": 409.11,
+              "kztApprox": 2455
+            }
+          ]
+        },
+        {
+          "slug": "ai_ultra",
+          "label": "Google AI Ultra (30 TB)",
+          "duration": "1 мес.",
+          "totalRegionsOnRullm": 24,
+          "minCountryCode": "PH",
+          "minCountry": "Филиппины",
+          "minLocalPrice": "₱ 11,900.00",
+          "minRub": 15493,
+          "minKztApprox": 92958,
+          "trRub": null,
+          "usRub": 16634,
+          "savingsVsUsPct": 7,
+          "regions": [
+            {
+              "countryCode": "PH",
+              "country": "Филиппины",
+              "currency": "PHP",
+              "localPrice": "₱ 11,900.00",
+              "rubPrice": 15493.07,
+              "kztApprox": 92958
+            },
+            {
+              "countryCode": "CA",
+              "country": "Канада",
+              "currency": "CAD",
+              "localPrice": "$279.99",
+              "rubPrice": 16387.1,
+              "kztApprox": 98323
+            },
+            {
+              "countryCode": "JP",
+              "country": "Япония",
+              "currency": "JPY",
+              "localPrice": "¥32,000",
+              "rubPrice": 16578.21,
+              "kztApprox": 99469
+            },
+            {
+              "countryCode": "CH",
+              "country": "Швейцария",
+              "currency": "CHF",
+              "localPrice": "CHF 170.00",
+              "rubPrice": 16590.22,
+              "kztApprox": 99541
+            },
+            {
+              "countryCode": "US",
+              "country": "США",
+              "currency": "USD",
+              "localPrice": "$199.99",
+              "rubPrice": 16633.95,
+              "kztApprox": 99804
+            },
+            {
+              "countryCode": "UA",
+              "country": "Украина",
+              "currency": "USD",
+              "localPrice": "199,99 USD",
+              "rubPrice": 16633.95,
+              "kztApprox": 99804
+            },
+            {
+              "countryCode": "MX",
+              "country": "Мексика",
+              "currency": "MXN",
+              "localPrice": "$3,949.00",
+              "rubPrice": 16639.28,
+              "kztApprox": 99836
+            },
+            {
+              "countryCode": "HK",
+              "country": "Гонконг",
+              "currency": "HKD",
+              "localPrice": "HK$ 1,588.00",
+              "rubPrice": 16894.52,
+              "kztApprox": 101367
+            },
+            {
+              "countryCode": "AE",
+              "country": "ОАЭ",
+              "currency": "AED",
+              "localPrice": "AED 769.99",
+              "rubPrice": 17439.13,
+              "kztApprox": 104635
+            },
+            {
+              "countryCode": "CL",
+              "country": "Чили",
+              "currency": "CLP",
+              "localPrice": "$220.000",
+              "rubPrice": 17759.94,
+              "kztApprox": 106560
+            },
+            {
+              "countryCode": "AU",
+              "country": "Австралия",
+              "currency": "AUD",
+              "localPrice": "$329.99",
+              "rubPrice": 18100.49,
+              "kztApprox": 108603
+            },
+            {
+              "countryCode": "SG",
+              "country": "Сингапур",
+              "currency": "SGD",
+              "localPrice": "S$ 289.98",
+              "rubPrice": 18647.03,
+              "kztApprox": 111882
+            },
+            {
+              "countryCode": "DE",
+              "country": "Германия",
+              "currency": "EUR",
+              "localPrice": "219,99 €",
+              "rubPrice": 19822.49,
+              "kztApprox": 118935
+            },
+            {
+              "countryCode": "GB",
+              "country": "Великобритания",
+              "currency": "GBP",
+              "localPrice": "£189.99",
+              "rubPrice": 20543.9,
+              "kztApprox": 123263
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "claude",
+      "name": "Claude",
+      "vendor": "Anthropic",
+      "plans": [
+        {
+          "slug": "pro_monthly",
+          "label": "Claude Pro",
+          "duration": "1 мес.",
+          "totalRegionsOnRullm": 49,
+          "minCountryCode": "PK",
+          "minCountry": "Пакистан",
+          "minLocalPrice": "Rs 4,900.00",
+          "minRub": 1477,
+          "minKztApprox": 8864,
+          "trRub": 1634,
+          "usRub": 1663,
+          "savingsVsUsPct": 11,
+          "regions": [
+            {
+              "countryCode": "PK",
+              "country": "Пакистан",
+              "currency": "PKR",
+              "localPrice": "Rs 4,900.00",
+              "rubPrice": 1477.35,
+              "kztApprox": 8864
+            },
+            {
+              "countryCode": "EG",
+              "country": "Египет",
+              "currency": "EGP",
+              "localPrice": "EGP 999.99",
+              "rubPrice": 1545.45,
+              "kztApprox": 9273
+            },
+            {
+              "countryCode": "JP",
+              "country": "Япония",
+              "currency": "JPY",
+              "localPrice": "¥3,000",
+              "rubPrice": 1554.21,
+              "kztApprox": 9325
+            },
+            {
+              "countryCode": "ID",
+              "country": "Индонезия",
+              "currency": "IDR",
+              "localPrice": "Rp 349ribu",
+              "rubPrice": 1582.37,
+              "kztApprox": 9494
+            },
+            {
+              "countryCode": "TR",
+              "country": "Турция",
+              "currency": "TRY",
+              "localPrice": "₺999,99",
+              "rubPrice": 1634.19,
+              "kztApprox": 9805
+            },
+            {
+              "countryCode": "CA",
+              "country": "Канада",
+              "currency": "CAD",
+              "localPrice": "$28.00",
+              "rubPrice": 1638.77,
+              "kztApprox": 9833
+            },
+            {
+              "countryCode": "AU",
+              "country": "Австралия",
+              "currency": "AUD",
+              "localPrice": "$30.00",
+              "rubPrice": 1645.55,
+              "kztApprox": 9873
+            },
+            {
+              "countryCode": "US",
+              "country": "США",
+              "currency": "USD",
+              "localPrice": "$20.00",
+              "rubPrice": 1663.48,
+              "kztApprox": 9981
+            },
+            {
+              "countryCode": "AR",
+              "country": "Аргентина",
+              "currency": "USD",
+              "localPrice": "USD 20.00",
+              "rubPrice": 1663.48,
+              "kztApprox": 9981
+            },
+            {
+              "countryCode": "PH",
+              "country": "Филиппины",
+              "currency": "PHP",
+              "localPrice": "₱ 1,290.00",
+              "rubPrice": 1679.5,
+              "kztApprox": 10077
+            },
+            {
+              "countryCode": "MX",
+              "country": "Мексика",
+              "currency": "MXN",
+              "localPrice": "$399.00",
+              "rubPrice": 1681.2,
+              "kztApprox": 10087
+            },
+            {
+              "countryCode": "RO",
+              "country": "Румыния",
+              "currency": "RON",
+              "localPrice": "99,99 lei",
+              "rubPrice": 1681.27,
+              "kztApprox": 10088
+            },
+            {
+              "countryCode": "IN",
+              "country": "Индия",
+              "currency": "INR",
+              "localPrice": "₹ 1,999",
+              "rubPrice": 1791.57,
+              "kztApprox": 10749
+            },
+            {
+              "countryCode": "BR",
+              "country": "Бразилия",
+              "currency": "BRL",
+              "localPrice": "R$ 129,90",
+              "rubPrice": 1898.93,
+              "kztApprox": 11394
+            },
+            {
+              "countryCode": "DE",
+              "country": "Германия",
+              "currency": "EUR",
+              "localPrice": "22,00 €",
+              "rubPrice": 1982.34,
+              "kztApprox": 11894
+            },
+            {
+              "countryCode": "GB",
+              "country": "Великобритания",
+              "currency": "GBP",
+              "localPrice": "£20.00",
+              "rubPrice": 2162.63,
+              "kztApprox": 12976
+            }
+          ]
+        },
+        {
+          "slug": "max_monthly",
+          "label": "Claude Max",
+          "duration": "1 мес.",
+          "totalRegionsOnRullm": 49,
+          "minCountryCode": "ID",
+          "minCountry": "Индонезия",
+          "minLocalPrice": "Rp 1,999juta",
+          "minRub": 9063,
+          "minKztApprox": 54381,
+          "trRub": 11439,
+          "usRub": 10396,
+          "savingsVsUsPct": 13,
+          "regions": [
+            {
+              "countryCode": "ID",
+              "country": "Индонезия",
+              "currency": "IDR",
+              "localPrice": "Rp 1,999juta",
+              "rubPrice": 9063.47,
+              "kztApprox": 54381
+            },
+            {
+              "countryCode": "CH",
+              "country": "Швейцария",
+              "currency": "CHF",
+              "localPrice": "CHF 100.00",
+              "rubPrice": 9758.95,
+              "kztApprox": 58554
+            },
+            {
+              "countryCode": "TW",
+              "country": "Тайвань",
+              "currency": "TWD",
+              "localPrice": "$3,990.00",
+              "rubPrice": 10062.49,
+              "kztApprox": 60375
+            },
+            {
+              "countryCode": "NZ",
+              "country": "Новая Зеландия",
+              "currency": "NZD",
+              "localPrice": "$229.99",
+              "rubPrice": 10305.13,
+              "kztApprox": 61831
+            },
+            {
+              "countryCode": "JP",
+              "country": "Япония",
+              "currency": "JPY",
+              "localPrice": "¥20,000",
+              "rubPrice": 10361.38,
+              "kztApprox": 62168
+            },
+            {
+              "countryCode": "US",
+              "country": "США",
+              "currency": "USD",
+              "localPrice": "$124.99",
+              "rubPrice": 10395.91,
+              "kztApprox": 62375
+            },
+            {
+              "countryCode": "AR",
+              "country": "Аргентина",
+              "currency": "USD",
+              "localPrice": "USD 124.99",
+              "rubPrice": 10395.91,
+              "kztApprox": 62375
+            },
+            {
+              "countryCode": "PH",
+              "country": "Филиппины",
+              "currency": "PHP",
+              "localPrice": "₱ 7,990.00",
+              "rubPrice": 10402.49,
+              "kztApprox": 62415
+            },
+            {
+              "countryCode": "PK",
+              "country": "Пакистан",
+              "currency": "PKR",
+              "localPrice": "Rs 34,900.00",
+              "rubPrice": 10522.35,
+              "kztApprox": 63134
+            },
+            {
+              "countryCode": "MX",
+              "country": "Мексика",
+              "currency": "MXN",
+              "localPrice": "$2,499.00",
+              "rubPrice": 10529.64,
+              "kztApprox": 63178
+            },
+            {
+              "countryCode": "CA",
+              "country": "Канада",
+              "currency": "CAD",
+              "localPrice": "$179.99",
+              "rubPrice": 10534.36,
+              "kztApprox": 63206
+            },
+            {
+              "countryCode": "EG",
+              "country": "Египет",
+              "currency": "EGP",
+              "localPrice": "EGP 6,999.99",
+              "rubPrice": 10818.23,
+              "kztApprox": 64909
+            },
+            {
+              "countryCode": "TR",
+              "country": "Турция",
+              "currency": "TRY",
+              "localPrice": "₺6.999,99",
+              "rubPrice": 11439.4,
+              "kztApprox": 68636
+            },
+            {
+              "countryCode": "IN",
+              "country": "Индия",
+              "currency": "INR",
+              "localPrice": "₹ 12,900",
+              "rubPrice": 11561.39,
+              "kztApprox": 69368
+            },
+            {
+              "countryCode": "BR",
+              "country": "Бразилия",
+              "currency": "BRL",
+              "localPrice": "R$ 799,90",
+              "rubPrice": 11693.25,
+              "kztApprox": 70160
+            },
+            {
+              "countryCode": "GB",
+              "country": "Великобритания",
+              "currency": "GBP",
+              "localPrice": "£119.99",
+              "rubPrice": 12974.7,
+              "kztApprox": 77848
+            },
+            {
+              "countryCode": "DE",
+              "country": "Германия",
+              "currency": "EUR",
+              "localPrice": "149,99 €",
+              "rubPrice": 13515.05,
+              "kztApprox": 81090
+            }
+          ]
+        },
+        {
+          "slug": "ultra_monthly",
+          "label": "Claude Ultra",
+          "duration": "1 мес.",
+          "totalRegionsOnRullm": 49,
+          "minCountryCode": "ID",
+          "minCountry": "Индонезия",
+          "minLocalPrice": "Rp 3,999juta",
+          "minRub": 18131,
+          "minKztApprox": 108789,
+          "trRub": 21245,
+          "usRub": 20793,
+          "savingsVsUsPct": 13,
+          "regions": [
+            {
+              "countryCode": "ID",
+              "country": "Индонезия",
+              "currency": "IDR",
+              "localPrice": "Rp 3,999juta",
+              "rubPrice": 18131.47,
+              "kztApprox": 108789
+            },
+            {
+              "countryCode": "PH",
+              "country": "Филиппины",
+              "currency": "PHP",
+              "localPrice": "₱ 14,990.00",
+              "rubPrice": 19516.07,
+              "kztApprox": 117096
+            },
+            {
+              "countryCode": "CH",
+              "country": "Швейцария",
+              "currency": "CHF",
+              "localPrice": "CHF 200.00",
+              "rubPrice": 19517.91,
+              "kztApprox": 117107
+            },
+            {
+              "countryCode": "EG",
+              "country": "Египет",
+              "currency": "EGP",
+              "localPrice": "EGP 12,999.99",
+              "rubPrice": 20091.02,
+              "kztApprox": 120546
+            },
+            {
+              "countryCode": "TW",
+              "country": "Тайвань",
+              "currency": "TWD",
+              "localPrice": "$7,990.00",
+              "rubPrice": 20150.2,
+              "kztApprox": 120901
+            },
+            {
+              "countryCode": "PL",
+              "country": "Польша",
+              "currency": "PLN",
+              "localPrice": "999,99 zł",
+              "rubPrice": 20245.99,
+              "kztApprox": 121476
+            },
+            {
+              "countryCode": "CA",
+              "country": "Канада",
+              "currency": "CAD",
+              "localPrice": "$349.99",
+              "rubPrice": 20484.02,
+              "kztApprox": 122904
+            },
+            {
+              "countryCode": "JP",
+              "country": "Япония",
+              "currency": "JPY",
+              "localPrice": "¥40,000",
+              "rubPrice": 20722.76,
+              "kztApprox": 124337
+            },
+            {
+              "countryCode": "US",
+              "country": "США",
+              "currency": "USD",
+              "localPrice": "$249.99",
+              "rubPrice": 20792.65,
+              "kztApprox": 124756
+            },
+            {
+              "countryCode": "AR",
+              "country": "Аргентина",
+              "currency": "USD",
+              "localPrice": "USD 249.99",
+              "rubPrice": 20792.65,
+              "kztApprox": 124756
+            },
+            {
+              "countryCode": "MX",
+              "country": "Мексика",
+              "currency": "MXN",
+              "localPrice": "$4,999.00",
+              "rubPrice": 21063.5,
+              "kztApprox": 126381
+            },
+            {
+              "countryCode": "PK",
+              "country": "Пакистан",
+              "currency": "PKR",
+              "localPrice": "Rs 69,900.00",
+              "rubPrice": 21074.85,
+              "kztApprox": 126449
+            },
+            {
+              "countryCode": "TR",
+              "country": "Турция",
+              "currency": "TRY",
+              "localPrice": "₺12.999,99",
+              "rubPrice": 21244.62,
+              "kztApprox": 127468
+            },
+            {
+              "countryCode": "BR",
+              "country": "Бразилия",
+              "currency": "BRL",
+              "localPrice": "R$ 1.499,90",
+              "rubPrice": 21926.12,
+              "kztApprox": 131557
+            },
+            {
+              "countryCode": "IN",
+              "country": "Индия",
+              "currency": "INR",
+              "localPrice": "₹ 24,900",
+              "rubPrice": 22316.18,
+              "kztApprox": 133897
+            },
+            {
+              "countryCode": "DE",
+              "country": "Германия",
+              "currency": "EUR",
+              "localPrice": "299,99 €",
+              "rubPrice": 27031,
+              "kztApprox": 162186
+            },
+            {
+              "countryCode": "GB",
+              "country": "Великобритания",
+              "currency": "GBP",
+              "localPrice": "£249.99",
+              "rubPrice": 27031.79,
+              "kztApprox": 162191
+            }
+          ]
+        },
+        {
+          "slug": "pro_annual",
+          "label": "Claude Pro Annual",
+          "duration": "1 год",
+          "totalRegionsOnRullm": 49,
+          "minCountryCode": "EG",
+          "minCountry": "Египет",
+          "minLocalPrice": "EGP 9,999.99",
+          "minRub": 15455,
+          "minKztApprox": 92728,
+          "trRub": 19610,
+          "usRub": 17882,
+          "savingsVsUsPct": 14,
+          "regions": [
+            {
+              "countryCode": "EG",
+              "country": "Египет",
+              "currency": "EGP",
+              "localPrice": "EGP 9,999.99",
+              "rubPrice": 15454.62,
+              "kztApprox": 92728
+            },
+            {
+              "countryCode": "PH",
+              "country": "Филиппины",
+              "currency": "PHP",
+              "localPrice": "₱ 12,990.00",
+              "rubPrice": 16912.19,
+              "kztApprox": 101473
+            },
+            {
+              "countryCode": "CA",
+              "country": "Канада",
+              "currency": "CAD",
+              "localPrice": "$299.99",
+              "rubPrice": 17557.65,
+              "kztApprox": 105346
+            },
+            {
+              "countryCode": "TW",
+              "country": "Тайвань",
+              "currency": "TWD",
+              "localPrice": "$6,990.00",
+              "rubPrice": 17628.28,
+              "kztApprox": 105770
+            },
+            {
+              "countryCode": "IN",
+              "country": "Индия",
+              "currency": "INR",
+              "localPrice": "₹ 19,900",
+              "rubPrice": 17835.02,
+              "kztApprox": 107010
+            },
+            {
+              "countryCode": "US",
+              "country": "США",
+              "currency": "USD",
+              "localPrice": "$214.99",
+              "rubPrice": 17881.56,
+              "kztApprox": 107289
+            },
+            {
+              "countryCode": "AR",
+              "country": "Аргентина",
+              "currency": "USD",
+              "localPrice": "USD 214.99",
+              "rubPrice": 17881.56,
+              "kztApprox": 107289
+            },
+            {
+              "countryCode": "NZ",
+              "country": "Новая Зеландия",
+              "currency": "NZD",
+              "localPrice": "$399.99",
+              "rubPrice": 17922.3,
+              "kztApprox": 107534
+            },
+            {
+              "countryCode": "PK",
+              "country": "Пакистан",
+              "currency": "PKR",
+              "localPrice": "Rs 59,900.00",
+              "rubPrice": 18059.85,
+              "kztApprox": 108359
+            },
+            {
+              "countryCode": "AE",
+              "country": "ОАЭ",
+              "currency": "AED",
+              "localPrice": "AED 799.99",
+              "rubPrice": 18118.59,
+              "kztApprox": 108712
+            },
+            {
+              "countryCode": "ID",
+              "country": "Индонезия",
+              "currency": "IDR",
+              "localPrice": "Rp 3,999juta",
+              "rubPrice": 18131.47,
+              "kztApprox": 108789
+            },
+            {
+              "countryCode": "JP",
+              "country": "Япония",
+              "currency": "JPY",
+              "localPrice": "¥35,000",
+              "rubPrice": 18132.42,
+              "kztApprox": 108795
+            },
+            {
+              "countryCode": "BR",
+              "country": "Бразилия",
+              "currency": "BRL",
+              "localPrice": "R$ 1.299,90",
+              "rubPrice": 19002.44,
+              "kztApprox": 114015
+            },
+            {
+              "countryCode": "TR",
+              "country": "Турция",
+              "currency": "TRY",
+              "localPrice": "₺11.999,99",
+              "rubPrice": 19610.42,
+              "kztApprox": 117663
+            },
+            {
+              "countryCode": "GB",
+              "country": "Великобритания",
+              "currency": "GBP",
+              "localPrice": "£199.99",
+              "rubPrice": 21625.22,
+              "kztApprox": 129751
+            },
+            {
+              "countryCode": "DE",
+              "country": "Германия",
+              "currency": "EUR",
+              "localPrice": "249,99 €",
+              "rubPrice": 22525.68,
+              "kztApprox": 135154
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "grok",
+      "name": "Grok",
+      "vendor": "xAI",
+      "plans": [
+        {
+          "slug": "supergrok",
+          "label": "SuperGrok",
+          "duration": "1 мес.",
+          "totalRegionsOnRullm": 49,
+          "minCountryCode": "TR",
+          "minCountry": "Турция",
+          "minLocalPrice": "₺1.299,99",
+          "minRub": 2124,
+          "minKztApprox": 12747,
+          "trRub": 2124,
+          "usRub": 2495,
+          "savingsVsUsPct": 15,
+          "regions": [
+            {
+              "countryCode": "TR",
+              "country": "Турция",
+              "currency": "TRY",
+              "localPrice": "₺1.299,99",
+              "rubPrice": 2124.45,
+              "kztApprox": 12747
+            },
+            {
+              "countryCode": "BR",
+              "country": "Бразилия",
+              "currency": "BRL",
+              "localPrice": "R$ 149,90",
+              "rubPrice": 2191.3,
+              "kztApprox": 13148
+            },
+            {
+              "countryCode": "NZ",
+              "country": "Новая Зеландия",
+              "currency": "NZD",
+              "localPrice": "$50.00",
+              "rubPrice": 2240.34,
+              "kztApprox": 13442
+            },
+            {
+              "countryCode": "ID",
+              "country": "Индонезия",
+              "currency": "IDR",
+              "localPrice": "Rp 499ribu",
+              "rubPrice": 2262.47,
+              "kztApprox": 13575
+            },
+            {
+              "countryCode": "EG",
+              "country": "Египет",
+              "currency": "EGP",
+              "localPrice": "EGP 1,499.99",
+              "rubPrice": 2318.18,
+              "kztApprox": 13909
+            },
+            {
+              "countryCode": "PH",
+              "country": "Филиппины",
+              "currency": "PHP",
+              "localPrice": "₱ 1,790.00",
+              "rubPrice": 2330.47,
+              "kztApprox": 13983
+            },
+            {
+              "countryCode": "CA",
+              "country": "Канада",
+              "currency": "CAD",
+              "localPrice": "$40.00",
+              "rubPrice": 2341.1,
+              "kztApprox": 14047
+            },
+            {
+              "countryCode": "PK",
+              "country": "Пакистан",
+              "currency": "PKR",
+              "localPrice": "Rs 7,900.00",
+              "rubPrice": 2381.85,
+              "kztApprox": 14291
+            },
+            {
+              "countryCode": "HK",
+              "country": "Гонконг",
+              "currency": "HKD",
+              "localPrice": "HK$ 228.00",
+              "rubPrice": 2425.66,
+              "kztApprox": 14554
+            },
+            {
+              "countryCode": "TH",
+              "country": "Таиланд",
+              "currency": "THB",
+              "localPrice": "฿999.00",
+              "rubPrice": 2449.13,
+              "kztApprox": 14695
+            },
+            {
+              "countryCode": "US",
+              "country": "США",
+              "currency": "USD",
+              "localPrice": "$30.00",
+              "rubPrice": 2495.22,
+              "kztApprox": 14971
+            },
+            {
+              "countryCode": "AR",
+              "country": "Аргентина",
+              "currency": "USD",
+              "localPrice": "USD 30.00",
+              "rubPrice": 2495.22,
+              "kztApprox": 14971
+            },
+            {
+              "countryCode": "JP",
+              "country": "Япония",
+              "currency": "JPY",
+              "localPrice": "¥5,000",
+              "rubPrice": 2590.34,
+              "kztApprox": 15542
+            },
+            {
+              "countryCode": "IN",
+              "country": "Индия",
+              "currency": "INR",
+              "localPrice": "₹ 2,900",
+              "rubPrice": 2599.07,
+              "kztApprox": 15594
+            },
+            {
+              "countryCode": "DE",
+              "country": "Германия",
+              "currency": "EUR",
+              "localPrice": "35,00 €",
+              "rubPrice": 3153.72,
+              "kztApprox": 18922
+            },
+            {
+              "countryCode": "GB",
+              "country": "Великобритания",
+              "currency": "GBP",
+              "localPrice": "£30.00",
+              "rubPrice": 3243.94,
+              "kztApprox": 19464
+            }
+          ]
+        },
+        {
+          "slug": "supergrok_lite",
+          "label": "SuperGrok Lite",
+          "duration": "1 мес.",
+          "totalRegionsOnRullm": 48,
+          "minCountryCode": "ID",
+          "minCountry": "Индонезия",
+          "minLocalPrice": "Rp 169ribu",
+          "minRub": 766,
+          "minKztApprox": 4598,
+          "trRub": 817,
+          "usRub": 832,
+          "savingsVsUsPct": 8,
+          "regions": [
+            {
+              "countryCode": "ID",
+              "country": "Индонезия",
+              "currency": "IDR",
+              "localPrice": "Rp 169ribu",
+              "rubPrice": 766.25,
+              "kztApprox": 4598
+            },
+            {
+              "countryCode": "EG",
+              "country": "Египет",
+              "currency": "EGP",
+              "localPrice": "EGP 499.99",
+              "rubPrice": 772.72,
+              "kztApprox": 4636
+            },
+            {
+              "countryCode": "JP",
+              "country": "Япония",
+              "currency": "JPY",
+              "localPrice": "¥1,500",
+              "rubPrice": 777.1,
+              "kztApprox": 4663
+            },
+            {
+              "countryCode": "PH",
+              "country": "Филиппины",
+              "currency": "PHP",
+              "localPrice": "₱ 599.00",
+              "rubPrice": 779.86,
+              "kztApprox": 4679
+            },
+            {
+              "countryCode": "CL",
+              "country": "Чили",
+              "currency": "CLP",
+              "localPrice": "$9.990",
+              "rubPrice": 806.46,
+              "kztApprox": 4839
+            },
+            {
+              "countryCode": "TW",
+              "country": "Тайвань",
+              "currency": "TWD",
+              "localPrice": "$320.00",
+              "rubPrice": 807.02,
+              "kztApprox": 4842
+            },
+            {
+              "countryCode": "TR",
+              "country": "Турция",
+              "currency": "TRY",
+              "localPrice": "₺499,99",
+              "rubPrice": 817.09,
+              "kztApprox": 4903
+            },
+            {
+              "countryCode": "CA",
+              "country": "Канада",
+              "currency": "CAD",
+              "localPrice": "$14.00",
+              "rubPrice": 819.38,
+              "kztApprox": 4916
+            },
+            {
+              "countryCode": "AU",
+              "country": "Австралия",
+              "currency": "AUD",
+              "localPrice": "$15.00",
+              "rubPrice": 822.77,
+              "kztApprox": 4937
+            },
+            {
+              "countryCode": "US",
+              "country": "США",
+              "currency": "USD",
+              "localPrice": "$10.00",
+              "rubPrice": 831.74,
+              "kztApprox": 4990
+            },
+            {
+              "countryCode": "AR",
+              "country": "Аргентина",
+              "currency": "USD",
+              "localPrice": "USD 10.00",
+              "rubPrice": 831.74,
+              "kztApprox": 4990
+            },
+            {
+              "countryCode": "MX",
+              "country": "Мексика",
+              "currency": "MXN",
+              "localPrice": "$199.00",
+              "rubPrice": 838.49,
+              "kztApprox": 5031
+            },
+            {
+              "countryCode": "PK",
+              "country": "Пакистан",
+              "currency": "PKR",
+              "localPrice": "Rs 2,900.00",
+              "rubPrice": 874.35,
+              "kztApprox": 5246
+            },
+            {
+              "countryCode": "BR",
+              "country": "Бразилия",
+              "currency": "BRL",
+              "localPrice": "R$ 59,90",
+              "rubPrice": 875.64,
+              "kztApprox": 5254
+            },
+            {
+              "countryCode": "DE",
+              "country": "Германия",
+              "currency": "EUR",
+              "localPrice": "10,00 €",
+              "rubPrice": 901.06,
+              "kztApprox": 5406
+            },
+            {
+              "countryCode": "GB",
+              "country": "Великобритания",
+              "currency": "GBP",
+              "localPrice": "£10.00",
+              "rubPrice": 1081.31,
+              "kztApprox": 6488
+            }
+          ]
+        },
+        {
+          "slug": "supergrok_plus",
+          "label": "SuperGrok Plus",
+          "duration": "1 мес.",
+          "totalRegionsOnRullm": 49,
+          "minCountryCode": "PK",
+          "minCountry": "Пакистан",
+          "minLocalPrice": "Rs 24,900.00",
+          "minRub": 7507,
+          "minKztApprox": 45044,
+          "trRub": 8171,
+          "usRub": 8317,
+          "savingsVsUsPct": 10,
+          "regions": [
+            {
+              "countryCode": "PK",
+              "country": "Пакистан",
+              "currency": "PKR",
+              "localPrice": "Rs 24,900.00",
+              "rubPrice": 7507.35,
+              "kztApprox": 45044
+            },
+            {
+              "countryCode": "TW",
+              "country": "Тайвань",
+              "currency": "TWD",
+              "localPrice": "$2,990.00",
+              "rubPrice": 7540.56,
+              "kztApprox": 45243
+            },
+            {
+              "countryCode": "CA",
+              "country": "Канада",
+              "currency": "CAD",
+              "localPrice": "$129.00",
+              "rubPrice": 7550.04,
+              "kztApprox": 45300
+            },
+            {
+              "countryCode": "ID",
+              "country": "Индонезия",
+              "currency": "IDR",
+              "localPrice": "Rp 1,699juta",
+              "rubPrice": 7703.27,
+              "kztApprox": 46220
+            },
+            {
+              "countryCode": "EG",
+              "country": "Египет",
+              "currency": "EGP",
+              "localPrice": "EGP 4,999.99",
+              "rubPrice": 7727.3,
+              "kztApprox": 46364
+            },
+            {
+              "countryCode": "JP",
+              "country": "Япония",
+              "currency": "JPY",
+              "localPrice": "¥15,000",
+              "rubPrice": 7771.03,
+              "kztApprox": 46626
+            },
+            {
+              "countryCode": "PH",
+              "country": "Филиппины",
+              "currency": "PHP",
+              "localPrice": "₱ 5,990.00",
+              "rubPrice": 7798.61,
+              "kztApprox": 46792
+            },
+            {
+              "countryCode": "CL",
+              "country": "Чили",
+              "currency": "CLP",
+              "localPrice": "$99.990",
+              "rubPrice": 8071.89,
+              "kztApprox": 48431
+            },
+            {
+              "countryCode": "TR",
+              "country": "Турция",
+              "currency": "TRY",
+              "localPrice": "₺4.999,99",
+              "rubPrice": 8171,
+              "kztApprox": 49026
+            },
+            {
+              "countryCode": "AU",
+              "country": "Австралия",
+              "currency": "AUD",
+              "localPrice": "$150.00",
+              "rubPrice": 8227.74,
+              "kztApprox": 49366
+            },
+            {
+              "countryCode": "US",
+              "country": "США",
+              "currency": "USD",
+              "localPrice": "$100.00",
+              "rubPrice": 8317.39,
+              "kztApprox": 49904
+            },
+            {
+              "countryCode": "AR",
+              "country": "Аргентина",
+              "currency": "USD",
+              "localPrice": "USD 100.00",
+              "rubPrice": 8317.39,
+              "kztApprox": 49904
+            },
+            {
+              "countryCode": "BR",
+              "country": "Бразилия",
+              "currency": "BRL",
+              "localPrice": "R$ 599,90",
+              "rubPrice": 8769.57,
+              "kztApprox": 52617
+            },
+            {
+              "countryCode": "IN",
+              "country": "Индия",
+              "currency": "INR",
+              "localPrice": "₹ 9,900",
+              "rubPrice": 8872.7,
+              "kztApprox": 53236
+            },
+            {
+              "countryCode": "DE",
+              "country": "Германия",
+              "currency": "EUR",
+              "localPrice": "100,00 €",
+              "rubPrice": 9010.63,
+              "kztApprox": 54064
+            },
+            {
+              "countryCode": "GB",
+              "country": "Великобритания",
+              "currency": "GBP",
+              "localPrice": "£100.00",
+              "rubPrice": 10813.15,
+              "kztApprox": 64879
+            }
+          ]
+        },
+        {
+          "slug": "supergrok_heavy",
+          "label": "SuperGrok Heavy",
+          "duration": "1 мес.",
+          "totalRegionsOnRullm": 49,
+          "minCountryCode": "PH",
+          "minCountry": "Филиппины",
+          "minLocalPrice": "₱ 14,990.00",
+          "minRub": 19516,
+          "minKztApprox": 117096,
+          "trRub": 21245,
+          "usRub": 24952,
+          "savingsVsUsPct": 22,
+          "regions": [
+            {
+              "countryCode": "PH",
+              "country": "Филиппины",
+              "currency": "PHP",
+              "localPrice": "₱ 14,990.00",
+              "rubPrice": 19516.07,
+              "kztApprox": 117096
+            },
+            {
+              "countryCode": "TR",
+              "country": "Турция",
+              "currency": "TRY",
+              "localPrice": "₺12.999,99",
+              "rubPrice": 21244.62,
+              "kztApprox": 127468
+            },
+            {
+              "countryCode": "NZ",
+              "country": "Новая Зеландия",
+              "currency": "NZD",
+              "localPrice": "$500.00",
+              "rubPrice": 22403.44,
+              "kztApprox": 134421
+            },
+            {
+              "countryCode": "ID",
+              "country": "Индонезия",
+              "currency": "IDR",
+              "localPrice": "Rp 4,999juta",
+              "rubPrice": 22665.47,
+              "kztApprox": 135993
+            },
+            {
+              "countryCode": "EG",
+              "country": "Египет",
+              "currency": "EGP",
+              "localPrice": "EGP 14,999.99",
+              "rubPrice": 23181.94,
+              "kztApprox": 139092
+            },
+            {
+              "countryCode": "CA",
+              "country": "Канада",
+              "currency": "CAD",
+              "localPrice": "$400.00",
+              "rubPrice": 23410.98,
+              "kztApprox": 140466
+            },
+            {
+              "countryCode": "PK",
+              "country": "Пакистан",
+              "currency": "PKR",
+              "localPrice": "Rs 79,900.00",
+              "rubPrice": 24089.85,
+              "kztApprox": 144539
+            },
+            {
+              "countryCode": "HK",
+              "country": "Гонконг",
+              "currency": "HKD",
+              "localPrice": "HK$ 2,288.00",
+              "rubPrice": 24341.72,
+              "kztApprox": 146050
+            },
+            {
+              "countryCode": "TH",
+              "country": "Таиланд",
+              "currency": "THB",
+              "localPrice": "฿9,990.00",
+              "rubPrice": 24491.29,
+              "kztApprox": 146948
+            },
+            {
+              "countryCode": "US",
+              "country": "США",
+              "currency": "USD",
+              "localPrice": "$300.00",
+              "rubPrice": 24952.18,
+              "kztApprox": 149713
+            },
+            {
+              "countryCode": "AR",
+              "country": "Аргентина",
+              "currency": "USD",
+              "localPrice": "USD 300.00",
+              "rubPrice": 24952.18,
+              "kztApprox": 149713
+            },
+            {
+              "countryCode": "TW",
+              "country": "Тайвань",
+              "currency": "TWD",
+              "localPrice": "$9,990.00",
+              "rubPrice": 25194.06,
+              "kztApprox": 151164
+            },
+            {
+              "countryCode": "JP",
+              "country": "Япония",
+              "currency": "JPY",
+              "localPrice": "¥50,000",
+              "rubPrice": 25903.45,
+              "kztApprox": 155421
+            },
+            {
+              "countryCode": "IN",
+              "country": "Индия",
+              "currency": "INR",
+              "localPrice": "₹ 29,900",
+              "rubPrice": 26797.34,
+              "kztApprox": 160784
+            },
+            {
+              "countryCode": "BR",
+              "country": "Бразилия",
+              "currency": "BRL",
+              "localPrice": "R$ 1.999,90",
+              "rubPrice": 29235.31,
+              "kztApprox": 175412
+            },
+            {
+              "countryCode": "DE",
+              "country": "Германия",
+              "currency": "EUR",
+              "localPrice": "349,00 €",
+              "rubPrice": 31447.11,
+              "kztApprox": 188683
+            },
+            {
+              "countryCode": "GB",
+              "country": "Великобритания",
+              "currency": "GBP",
+              "localPrice": "£300.00",
+              "rubPrice": 32439.45,
+              "kztApprox": 194637
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

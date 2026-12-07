@@ -1,0 +1,18 @@
+﻿Шлюз,Рейтинг,TTFT (мс),Аптайм 3д (%),DeepSeek V4.1 (₽/1M in),GPT-6.2 Sol (₽/1M in),GPT-6.2 Astra (₽/1M in),Claude Opus 5.5 (₽/1M in),Gemini 4 (₽/1M in),СБП РФ,УПД ООО/ИП,USDT/РК,Prompt Cache,Обзор на rullm.org
+Modelseed,89.4,1495,99.6,6.78,5.29,21.18,24.37,18.44,Да,Нет,Да,full,https://rullm.org/review/modelseed/
+HydraAI,85.2,1780,99.1,6.6,20,100,188,20,Да,Нет,Да,partial,https://rullm.org/review/hydraai/
+ProxyAPI,84.8,1950,99.2,26,420,680,840,450,Да,Да,Нет,partial,https://rullm.org/review/proxyapi/
+OpenRouter (USD эталон),83.9,1620,99.5,1.65,165,660,330,330,Нет,Нет,Да,full,https://rullm.org/review/openrouter/
+Polza.ai,83.5,2200,98.9,22,340,980,440,280,Да,Да,Нет,full,https://rullm.org/review/polza/
+VseGPT,81.2,2400,98.6,70,150,480,400,180,Да,Да,Нет,partial,https://rullm.org/review/vsegpt/
+RouterAI,80.4,2300,98.4,16.69,216.78,867.13,433.57,433.57,Да,Нет,Нет,partial,https://rullm.org/review/routerai/
+Timeweb Cloud AI,80.1,1920,99.4,28,350,1050,470,290,Да,Да,Нет,partial,https://rullm.org/review/timeweb/
+Cloud.ru Evolution FM,79.3,1850,99.6,34,450,1200,550,350,Да,Да,Нет,partial,https://rullm.org/review/cloudru/
+AITunnel,78.1,2350,98.5,60,390,1150,460,310,Да,Да,Нет,partial,https://rullm.org/review/aitunnel/
+ApiHost,77.6,2050,98.4,25,290,920,420,250,Да,Нет,Да,partial,https://rullm.org/review/apihost/
+BotHub,76.9,2500,98.1,32,380,1100,490,290,Да,Да,Да,none,https://rullm.org/review/bothub/
+NeuroAPI,76.2,2100,97.8,29,330,990,450,270,Да,Да,Да,partial,https://rullm.org/review/neuroapi/
+GPTunneL,75.4,2600,97.9,35,410,1180,510,300,Да,Да,Нет,none,https://rullm.org/review/gptunnel/
+ChadGPT / Chad API,74.9,2550,98.2,38,420,1220,530,310,Да,Да,Нет,none,https://rullm.org/review/chadgpt/
+GenAPI,74.6,2700,98,40,430,1250,520,330,Да,Да,Нет,none,https://rullm.org/review/genapi/
+Mitup AI,74.1,2650,98.1,36,410,1190,515,315,Да,Да,Нет,none,https://rullm.org/review/mitup/
