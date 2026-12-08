@@ -8,9 +8,10 @@
 Открытый справочник, датасет (JSON / CSV) и CLI-утилита на Node.js и Python для **сравнения цен AI-моделей по API** и **просмотра официальных подписок ChatGPT, Claude, Google AI Gemini и SuperGrok в рублях (₽)** по 50 странам мира.
 
 > **Интерактивная веб-версия с живым обновлением каждые 6 часов:**
-> - **Официальные подписки в рублях (50 стран, 18 тарифов):** [rullm.org/subscriptions/](https://rullm.org/subscriptions/)
-> - **Сравнение 17 AI API-шлюзов по 1 модели и TTFT-скорости:** [rullm.org/prices/](https://rullm.org/prices/)
-> - **Интерактивный калькулятор экономии и рейтинг шлюзов:** [rullm.org/](https://rullm.org/)
+> - **Калькулятор токенов и точка безубыточности (API vs подписка):** [rullm.org/calculator/](https://rullm.org/calculator/?utm_source=github&utm_medium=prices-ru)
+> - **Официальные подписки в рублях (50 стран, 18 тарифов):** [rullm.org/subscriptions/](https://rullm.org/subscriptions/?utm_source=github&utm_medium=prices-ru)
+> - **Сравнение 17 AI API-шлюзов по 1 модели и TTFT-скорости:** [rullm.org/prices/](https://rullm.org/prices/?utm_source=github&utm_medium=prices-ru)
+> - **Главный рейтинг шлюзов (OpenAI GPT-4o/5/6.2, Claude, DeepSeek, Gemini):** [rullm.org/](https://rullm.org/?utm_source=github&utm_medium=prices-ru)
 > - **Казахская версия репозитория (Қазақша / теңге):** [`kasaraexp/ai-baga-salystyru-zhane-resmi-zhazylymdar-kz`](https://github.com/kasaraexp/ai-baga-salystyru-zhane-resmi-zhazylymdar-kz)
 
 ---
@@ -83,9 +84,14 @@
 
 ## 3. Быстрый запуск CLI-просмотрщика цен (Node.js / Python)
 
-Внешние пакеты и API-ключи **не требуются** (чистый Node.js 18+ или Python 3.9+):
+Внешние пакеты и API-ключи **не требуются** (чистый Node.js 18+ или Python 3.9+), либо запуск в 1 команду через npm (`npx rullm-prices`):
 
 ```bash
+# Мгновенный запуск через npm без клонирования репозитория:
+npx rullm-prices --subscriptions chatgpt
+npx rullm-prices --model deepseek
+
+# Или локально из репозитория:
 git clone https://github.com/kasaraexp/ai-sravnenie-cen-modelej-i-podpisok-ru.git
 cd ai-sravnenie-cen-modelej-i-podpisok-ru
 
@@ -116,7 +122,7 @@ python3 ai_price_viewer.py --model deepseek
 |---|---|
 | **Обзоры AI-моделей** | [GPT-6.2 Astra & Sol](https://rullm.org/models/gpt-6-2-astra-sol/) • [Claude Opus 5.5](https://rullm.org/models/claude-opus-5-5/) • [DeepSeek V4.1 Flash](https://rullm.org/models/deepseek-v4-1-flash/) • [Gemini 4 Carbon/Hydrogen](https://rullm.org/models/gemini-4-neon-carbon-hydrogen/) • [GLM-5.3 Coding](https://rullm.org/models/glm-5-3-coding/) • [Seedream 5 / Seedance 2.5](https://rullm.org/models/seedream-5-seedance-2-5-media/) |
 | **Сравнения шлюзов 1-на-1** | [ProxyAPI vs Modelseed](https://rullm.org/vs/proxyapi-vs-modelseed/) • [VseGPT vs Modelseed](https://rullm.org/vs/vsegpt-vs-modelseed/) • [Polza.ai vs Modelseed](https://rullm.org/vs/polza-vs-modelseed/) • [AITunnel vs Modelseed](https://rullm.org/vs/aitunnel-vs-modelseed/) • [ProxyAPI vs VseGPT](https://rullm.org/vs/proxyapi-vs-vsegpt/) • [Polza.ai vs RouterAI](https://rullm.org/vs/polza-vs-routerai/) |
-| **Практические гайды** | [Бенчмарк скорости TTFT 2026](https://rullm.org/guides/ttft-speed-benchmark-2026/) • [Лучшее соотношение цена/качество](https://rullm.org/guides/best-value-api-gateways-2026/) • [Оплата AI API в РФ: СБП, карты, УПД для ООО/ИП](https://rullm.org/guides/pay-ai-api-russia-rub-sbp-upd/) • [Экономия до 90% на Prompt Caching](https://rullm.org/guides/prompt-cache-coding-agents-savings/) • [Чек-лист выбора LLM-шлюза](https://rullm.org/guides/how-to-choose-llm-gateway-checklist/) |
+| **Практические гайды** | [Калькулятор токенов ₽/₸](https://rullm.org/calculator/?utm_source=github&utm_medium=prices-ru) • [Цены OpenAI GPT-4o/5/6.2, Claude, DeepSeek, Gemini](https://rullm.org/guides/openai-claude-deepseek-api-prices-rub-2026/?utm_source=github&utm_medium=prices-ru) • [Бесплатные AI API и бонусы](https://rullm.org/guides/free-ai-api-bonuses-2026/?utm_source=github&utm_medium=prices-ru) • [n8n + AI API в рублях](https://rullm.org/guides/n8n-ai-api-gateway-rub-setup/?utm_source=github&utm_medium=prices-ru) • [Свой ChatGPT в Open WebUI](https://rullm.org/guides/open-webui-ai-api-ru-setup/?utm_source=github&utm_medium=prices-ru) • [Cline / Roo Code + Prompt Cache −90%](https://rullm.org/guides/cline-roo-code-api-gateway-ru/?utm_source=github&utm_medium=prices-ru) • [Цены API фото/видео (Flux, Seedream 5, Kling, Veo)](https://rullm.org/guides/multimodal-image-video-ai-api-prices-2026/?utm_source=github&utm_medium=prices-ru) • [Оплата из Казахстана (Kaspi/Halyk/USDT)](https://rullm.org/guides/chatgpt-claude-ai-api-kazakhstan-kaspi-ru/?utm_source=github&utm_medium=prices-ru) • [Бенчмарк TTFT 2026](https://rullm.org/guides/ttft-speed-benchmark-2026/?utm_source=github&utm_medium=prices-ru) • [Оплата в РФ: СБП и УПД](https://rullm.org/guides/pay-ai-api-russia-rub-sbp-upd/?utm_source=github&utm_medium=prices-ru) |
 | **Новости и аналитика** | [Новости рынка AI API и моделей](https://rullm.org/news/) • [Рынок AI API в РФ и СНГ 2026](https://rullm.org/news/cis-ai-api-market-rub-kzt-2026-report/) • [Методология рейтинга](https://rullm.org/methodology/) • [Добавить свой AI-шлюз в каталог](https://rullm.org/submit/) |
 
 ---
